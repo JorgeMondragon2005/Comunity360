@@ -102,35 +102,84 @@ export default function Dashboard({ user, token, onLogout }) {
     }
   };
 
+  const fetchRef = useRef(fetchAllAnalytics);
+  useEffect(() => {
+    fetchRef.current = fetchAllAnalytics;
+  });
+
   useEffect(() => {
     fetchAllAnalytics();
   }, [selectedChannel]);
 
   useEffect(() => {
-    const connectWS = () => {
-      const wsUrl = getWebSocketUrl();
-      const ws = new WebSocket(wsUrl);
-      wsRef.current = ws;
+    let ws = null;
+    let pingInterval = null;
+    let reconnectTimeout = null;
+    let isMounted = true;
 
-      ws.onopen = () => setWsConnected(true);
-      ws.onmessage = (evt) => {
-        try {
-          const msg = JSON.parse(evt.data);
-          setLastNotification(msg.message || 'Actualización en tiempo real recibida');
-          setTimeout(() => setLastNotification(null), 5000);
-        } catch (_) {}
-        fetchAllAnalytics();
-      };
-      ws.onclose = () => {
-        setWsConnected(false);
-        setTimeout(connectWS, 3000);
-      };
-      ws.onerror = () => setWsConnected(false);
+    const connectWS = () => {
+      try {
+        const wsUrl = getWebSocketUrl();
+        console.log('[WebSocket] Conectando a:', wsUrl);
+        ws = new WebSocket(wsUrl);
+        wsRef.current = ws;
+
+        ws.onopen = () => {
+          if (!isMounted) return;
+          console.log('[WebSocket] Conexión establecida con éxito.');
+          setWsConnected(true);
+          // Iniciar latido / ping cada 20 segundos para evitar que Render o el proxy cierren el socket
+          clearInterval(pingInterval);
+          pingInterval = setInterval(() => {
+            if (ws && ws.readyState === WebSocket.OPEN) {
+              ws.send('ping');
+            }
+          }, 20000);
+        };
+
+        ws.onmessage = (evt) => {
+          if (!isMounted) return;
+          if (evt.data === 'pong') return;
+          console.log('[WebSocket] Mensaje recibido del servidor:', evt.data);
+          try {
+            const msg = JSON.parse(evt.data);
+            setLastNotification(msg.message || 'Actualización en tiempo real recibida');
+            setTimeout(() => {
+              if (isMounted) setLastNotification(null);
+            }, 5000);
+          } catch (_) {}
+          // Ejecutar refresco inmediato de analíticas y feed
+          if (fetchRef.current) {
+            fetchRef.current();
+          }
+        };
+
+        ws.onclose = (evt) => {
+          if (!isMounted) return;
+          console.warn('[WebSocket] Conexión cerrada. Código:', evt.code);
+          setWsConnected(false);
+          clearInterval(pingInterval);
+          clearTimeout(reconnectTimeout);
+          reconnectTimeout = setTimeout(connectWS, 3000);
+        };
+
+        ws.onerror = (err) => {
+          if (!isMounted) return;
+          console.error('[WebSocket] Error en socket:', err);
+          setWsConnected(false);
+        };
+      } catch (err) {
+        console.error('[WebSocket] Excepción al inicializar:', err);
+      }
     };
 
     connectWS();
+
     return () => {
-      if (wsRef.current) wsRef.current.close();
+      isMounted = false;
+      clearInterval(pingInterval);
+      clearTimeout(reconnectTimeout);
+      if (ws) ws.close();
     };
   }, [token]);
 

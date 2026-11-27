@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Login from './components/Login';
 import Dashboard from './components/Dashboard';
+import { API_BASE_URL } from './apiConfig';
 
 export default function App() {
   const [token, setToken] = useState(null);
@@ -16,7 +17,7 @@ export default function App() {
       try {
         const parsedUser = JSON.parse(savedUser);
         // Validar token contra el backend
-        fetch('http://127.0.0.1:8000/api/auth/me', {
+        fetch(`${API_BASE_URL}/api/auth/me`, {
           headers: {
             'Authorization': `Bearer ${savedToken}`,
           },
@@ -53,7 +54,7 @@ export default function App() {
     // Si hay token, avisar al backend
     const currentToken = token || localStorage.getItem('community360_token');
     if (currentToken) {
-      fetch('http://127.0.0.1:8000/api/auth/logout', {
+      fetch(`${API_BASE_URL}/api/auth/logout`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${currentToken}`,
