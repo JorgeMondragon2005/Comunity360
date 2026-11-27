@@ -14,6 +14,13 @@ import {
 import { API_BASE_URL, getWebSocketUrl } from '../apiConfig';
 
 const PALETTE = ['#6366F1', '#06B6D4', '#10B981', '#F59E0B', '#EC4899', '#8B5CF6', '#3B82F6', '#14B8A6'];
+const COLOR_PRIMARY = '#6366F1';
+const COLOR_CYAN = '#06B6D4';
+const COLOR_EMERALD = '#10B981';
+const COLOR_AMBER = '#F59E0B';
+const COLOR_ROSE = '#F43F5E';
+const COLOR_PURPLE = '#8B5CF6';
+const COLOR_SLATE = '#64748B';
 
 // Formateador universal para eliminar cualquier guion bajo y capitalizar texto
 const formatCleanText = (str) => {
@@ -158,7 +165,7 @@ export default function Dashboard({ user, token, onLogout }) {
             width: '28px',
             height: '28px',
             borderRadius: '6px',
-            backgroundColor: 'var(--accent-primary)',
+            backgroundColor: COLOR_PRIMARY,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -182,7 +189,7 @@ export default function Dashboard({ user, token, onLogout }) {
               alignItems: 'center',
               gap: '0.5rem',
               backgroundColor: 'rgba(99, 102, 241, 0.15)',
-              border: '1px solid var(--accent-primary)',
+              border: `1px solid ${COLOR_PRIMARY}`,
               borderRadius: '6px',
               padding: '0.25rem 0.75rem',
               fontSize: '0.75rem',
@@ -274,7 +281,7 @@ export default function Dashboard({ user, token, onLogout }) {
                 padding: '0.85rem 0.15rem',
                 backgroundColor: 'transparent',
                 border: 'none',
-                borderBottom: isActive ? '2px solid var(--accent-primary)' : '2px solid transparent',
+                borderBottom: isActive ? `2px solid ${COLOR_PRIMARY}` : '2px solid transparent',
                 color: isActive ? 'var(--text-primary)' : 'var(--text-secondary)',
                 fontSize: '0.825rem',
                 fontWeight: isActive ? '600' : '400',
@@ -283,7 +290,7 @@ export default function Dashboard({ user, token, onLogout }) {
                 transition: 'all 0.15s ease',
               }}
             >
-              <Icon size={15} color={isActive ? 'var(--accent-primary)' : 'var(--text-tertiary)'} />
+              <Icon size={15} color={isActive ? COLOR_PRIMARY : 'var(--text-tertiary)'} />
               <span>{tab.label}</span>
             </button>
           );
@@ -305,7 +312,7 @@ export default function Dashboard({ user, token, onLogout }) {
                 <div style={{ fontSize: '1.75rem', fontWeight: '700', color: 'var(--text-primary)', marginTop: '0.25rem' }}>
                   {kpis?.total_usuarios.toLocaleString() || '1,068'}
                 </div>
-                <div style={{ fontSize: '0.725rem', color: 'var(--accent-emerald)', marginTop: '0.25rem', display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
+                <div style={{ fontSize: '0.725rem', color: COLOR_EMERALD, marginTop: '0.25rem', display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
                   <CheckCircle2 size={12} />
                   <span>100% verificado en padrón</span>
                 </div>
@@ -313,7 +320,7 @@ export default function Dashboard({ user, token, onLogout }) {
 
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>Usuarios Activos</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: 'var(--accent-emerald)', marginTop: '0.25rem' }}>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_EMERALD, marginTop: '0.25rem' }}>
                   {kpis?.usuarios_activos || 390}
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -322,8 +329,8 @@ export default function Dashboard({ user, token, onLogout }) {
               </div>
 
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid rgba(245, 158, 11, 0.3)', borderRadius: '8px', padding: '1.25rem' }}>
-                <span style={{ fontSize: '0.75rem', color: '#F59E0B', fontWeight: '500' }}>En Riesgo de Abandono</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: '#F59E0B', marginTop: '0.25rem' }}>
+                <span style={{ fontSize: '0.75rem', color: COLOR_AMBER, fontWeight: '500' }}>En Riesgo de Abandono</span>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_AMBER, marginTop: '0.25rem' }}>
                   {kpis?.usuarios_en_riesgo || 421}
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -343,7 +350,7 @@ export default function Dashboard({ user, token, onLogout }) {
 
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>Consentimiento Legal</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: 'var(--accent-cyan)', marginTop: '0.25rem' }}>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_CYAN, marginTop: '0.25rem' }}>
                   {kpis?.tasa_consentimiento || 100}%
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -368,8 +375,8 @@ export default function Dashboard({ user, token, onLogout }) {
                   </div>
                 </div>
 
-                <div style={{ width: '100%', height: '230px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 240, minHeight: 240 }}>
+                  <ResponsiveContainer width="100%" height={240}>
                     <PieChart>
                       <Pie
                         data={overview?.distribucion_estatus || []}
@@ -380,9 +387,10 @@ export default function Dashboard({ user, token, onLogout }) {
                         paddingAngle={3}
                         dataKey="cantidad"
                         nameKey="nombre"
+                        isAnimationActive={false}
                       >
                         {(overview?.distribucion_estatus || []).map((entry, index) => (
-                          <Cell key={`cell-${index}`} fill={entry.color} />
+                          <Cell key={`cell-${index}`} fill={entry.color || PALETTE[index % PALETTE.length]} />
                         ))}
                       </Pie>
                       <Tooltip 
@@ -411,8 +419,8 @@ export default function Dashboard({ user, token, onLogout }) {
                   </div>
                 </div>
 
-                <div style={{ width: '100%', height: '230px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 240, minHeight: 240 }}>
+                  <ResponsiveContainer width="100%" height={240}>
                     <BarChart data={overview?.engagement_por_estatus || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="estatus" tickFormatter={formatCleanText} stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
@@ -422,8 +430,8 @@ export default function Dashboard({ user, token, onLogout }) {
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
                       <Legend wrapperStyle={{ fontSize: '11px' }} />
-                      <Bar dataKey="mensajes_mes" name="Mensajes al mes" fill="var(--accent-primary)" radius={[4, 4, 0, 0]} />
-                      <Bar dataKey="reacciones_mes" name="Reacciones al mes" fill="var(--accent-cyan)" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="mensajes_mes" name="Mensajes al mes" fill={COLOR_PRIMARY} radius={[4, 4, 0, 0]} isAnimationActive={false} />
+                      <Bar dataKey="reacciones_mes" name="Reacciones al mes" fill={COLOR_CYAN} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -441,17 +449,17 @@ export default function Dashboard({ user, token, onLogout }) {
                 </p>
               </div>
 
-              <div style={{ width: '100%', height: '240px' }}>
-                <ResponsiveContainer width="100%" height="100%">
+              <div style={{ width: '100%', height: 240, minHeight: 240 }}>
+                <ResponsiveContainer width="100%" height={240}>
                   <AreaChart data={overview?.proyeccion_churn || []} margin={{ top: 10, right: 20, left: -10, bottom: 5 }}>
                     <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                     <XAxis dataKey="periodo" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                     <YAxis stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                     <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
                     <Legend wrapperStyle={{ fontSize: '11px' }} />
-                    <Area type="monotone" dataKey="activos_con_campaña" name="Activos proyectados con campaña" stroke="#10B981" fill="rgba(16, 185, 129, 0.15)" strokeWidth={2} />
-                    <Area type="monotone" dataKey="activos_inercial" name="Activos inercial sin acción" stroke="#F59E0B" fill="rgba(245, 158, 11, 0.15)" strokeWidth={2} />
-                    <Area type="monotone" dataKey="inactivos_inercial" name="Inactivos inercial acumulados" stroke="#64748B" fill="rgba(100, 116, 139, 0.15)" strokeWidth={2} />
+                    <Area type="monotone" dataKey="activos_con_campaña" name="Activos proyectados con campaña" stroke={COLOR_EMERALD} fill="rgba(16, 185, 129, 0.15)" strokeWidth={2} isAnimationActive={false} />
+                    <Area type="monotone" dataKey="activos_inercial" name="Activos inercial sin acción" stroke={COLOR_AMBER} fill="rgba(245, 158, 11, 0.15)" strokeWidth={2} isAnimationActive={false} />
+                    <Area type="monotone" dataKey="inactivos_inercial" name="Inactivos inercial acumulados" stroke={COLOR_SLATE} fill="rgba(100, 116, 139, 0.15)" strokeWidth={2} isAnimationActive={false} />
                   </AreaChart>
                 </ResponsiveContainer>
               </div>
@@ -475,7 +483,7 @@ export default function Dashboard({ user, token, onLogout }) {
                   <tbody>
                     {(overview?.criterios_estatus || []).map((row, idx) => (
                       <tr key={idx} style={{ borderBottom: '1px solid var(--border-subtle)' }}>
-                        <td style={{ padding: '0.65rem 0.75rem', fontWeight: '600', color: row.estatus === 'Activo' ? 'var(--accent-emerald)' : row.estatus === 'En Riesgo' ? '#F59E0B' : 'var(--text-tertiary)' }}>
+                        <td style={{ padding: '0.65rem 0.75rem', fontWeight: '600', color: row.estatus === 'Activo' ? COLOR_EMERALD : row.estatus === 'En Riesgo' ? COLOR_AMBER : 'var(--text-tertiary)' }}>
                           {formatCleanText(row.estatus)}
                         </td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)' }}>{row.condicion}</td>
@@ -499,7 +507,7 @@ export default function Dashboard({ user, token, onLogout }) {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '1rem', marginBottom: '1.75rem' }}>
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>Artistas y Creadores</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: 'var(--accent-primary)', marginTop: '0.25rem' }}>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_PRIMARY, marginTop: '0.25rem' }}>
                   {economy?.kpis?.total_artistas || 288}
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -509,7 +517,7 @@ export default function Dashboard({ user, token, onLogout }) {
 
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>Audiencia y Fans</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: 'var(--accent-cyan)', marginTop: '0.25rem' }}>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_CYAN, marginTop: '0.25rem' }}>
                   {economy?.kpis?.total_audiencia || 780}
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -519,7 +527,7 @@ export default function Dashboard({ user, token, onLogout }) {
 
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>Total Comisiones Registradas</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: 'var(--accent-emerald)', marginTop: '0.25rem' }}>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_EMERALD, marginTop: '0.25rem' }}>
                   {economy?.kpis?.total_comisiones || 739}
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -539,7 +547,7 @@ export default function Dashboard({ user, token, onLogout }) {
 
               <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>Asistentes a Eventos</span>
-                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: '#F59E0B', marginTop: '0.25rem' }}>
+                <div style={{ fontSize: '1.75rem', fontWeight: '700', color: COLOR_AMBER, marginTop: '0.25rem' }}>
                   {economy?.kpis?.asistentes_eventos || 249}
                 </div>
                 <div style={{ fontSize: '0.725rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>
@@ -559,8 +567,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Equilibrio entre oferta creativa (ilustradores) y demanda (fans y coleccionistas)
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <PieChart>
                       <Pie
                         data={economy?.distribucion_roles || []}
@@ -571,9 +579,10 @@ export default function Dashboard({ user, token, onLogout }) {
                         paddingAngle={4}
                         dataKey="cantidad"
                         nameKey="rol"
+                        isAnimationActive={false}
                       >
                         {(economy?.distribucion_roles || []).map((entry, index) => (
-                          <Cell key={`cell-${index}`} fill={entry.color} />
+                          <Cell key={`cell-${index}`} fill={entry.color || PALETTE[index % PALETTE.length]} />
                         ))}
                       </Pie>
                       <Tooltip 
@@ -597,8 +606,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Distribución de compras de arte personalizado en la comunidad
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={economy?.comisiones_distribucion || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="rango" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
@@ -607,7 +616,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         formatter={(val) => [`${val} miembros`, 'Total']}
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
-                      <Bar dataKey="cantidad" name="Miembros" fill="#6366F1" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="cantidad" name="Miembros" fill={COLOR_PRIMARY} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -625,8 +634,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Frecuencia de concurrencia física a reuniones y festivales
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={economy?.eventos_distribucion || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="rango" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
@@ -635,7 +644,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         formatter={(val) => [`${val} miembros`, 'Total']}
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
-                      <Bar dataKey="cantidad" name="Miembros" fill="#10B981" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="cantidad" name="Miembros" fill={COLOR_EMERALD} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -649,16 +658,16 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Promedio de compras entre colegas, asistencia física y mensajes mensuales
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={economy?.comparativa_roles || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="rol" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <YAxis stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
                       <Legend wrapperStyle={{ fontSize: '11px' }} />
-                      <Bar dataKey="comisiones_promedio" name="Comisiones compradas (promedio)" fill="#06B6D4" radius={[4, 4, 0, 0]} />
-                      <Bar dataKey="eventos_promedio" name="Eventos asistidos (promedio)" fill="#F59E0B" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="comisiones_promedio" name="Comisiones compradas (promedio)" fill={COLOR_CYAN} radius={[4, 4, 0, 0]} isAnimationActive={false} />
+                      <Bar dataKey="eventos_promedio" name="Eventos asistidos (promedio)" fill={COLOR_AMBER} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -685,7 +694,7 @@ export default function Dashboard({ user, token, onLogout }) {
                     {(economy?.tabla_segmentacion || []).map((row, idx) => (
                       <tr key={idx} style={{ borderBottom: '1px solid var(--border-subtle)' }}>
                         <td style={{ padding: '0.65rem 0.75rem', fontWeight: '600', color: 'var(--text-primary)' }}>{row.segmento}</td>
-                        <td style={{ padding: '0.65rem 0.75rem', color: 'var(--accent-primary)', fontFamily: 'var(--font-mono)' }}>{row.rango}</td>
+                        <td style={{ padding: '0.65rem 0.75rem', color: COLOR_PRIMARY, fontFamily: 'var(--font-mono)' }}>{row.rango}</td>
                         <td style={{ padding: '0.65rem 0.75rem', fontWeight: '600', color: 'var(--text-primary)' }}>{row.miembros}</td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)' }}>{row.porcentaje}%</td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)' }}>{row.descripcion}</td>
@@ -714,8 +723,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Distribución de mensajes y comentarios registrados en la muestra auditada
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={channelsData?.canales || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="canal" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
@@ -724,7 +733,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         formatter={(val) => [`${val} interacciones`, 'Volumen']}
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
-                      <Bar dataKey="total" name="Interacciones" fill="var(--accent-primary)" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="total" name="Interacciones" fill={COLOR_PRIMARY} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -738,8 +747,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Polaridad media normalizada entre -1.0 (muy crítico) y +1.0 (muy favorable)
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={channelsData?.canales || []} layout="vertical" margin={{ top: 10, right: 20, left: 10, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis type="number" domain={[-0.2, 0.7]} stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
@@ -748,7 +757,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         formatter={(val) => [`${val > 0 ? '+' : ''}${val}`, 'Sentimiento']}
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
-                      <Bar dataKey="sentimiento" name="Sentimiento medio" fill="var(--accent-cyan)" radius={[0, 4, 4, 0]} />
+                      <Bar dataKey="sentimiento" name="Sentimiento medio" fill={COLOR_CYAN} radius={[0, 4, 4, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -766,8 +775,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Desglose por formato de contenido
                 </p>
-                <div style={{ width: '100%', height: '200px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 210, minHeight: 210 }}>
+                  <ResponsiveContainer width="100%" height={210}>
                     <PieChart>
                       <Pie
                         data={channelsData?.tipos || []}
@@ -778,6 +787,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         paddingAngle={3}
                         dataKey="total"
                         nameKey="tipo"
+                        isAnimationActive={false}
                       >
                         {(channelsData?.tipos || []).map((_, index) => (
                           <Cell key={`cell-${index}`} fill={PALETTE[index % PALETTE.length]} />
@@ -804,14 +814,14 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Volumen agrupado de Lunes a Domingo
                 </p>
-                <div style={{ width: '100%', height: '200px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 210, minHeight: 210 }}>
+                  <ResponsiveContainer width="100%" height={210}>
                     <AreaChart data={channelsData?.dias_semana || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="dia" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <YAxis stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
-                      <Area type="monotone" dataKey="total" name="Interacciones" stroke="var(--accent-primary)" fill="rgba(99, 102, 241, 0.2)" />
+                      <Area type="monotone" dataKey="total" name="Interacciones" stroke={COLOR_PRIMARY} fill="rgba(99, 102, 241, 0.2)" isAnimationActive={false} />
                     </AreaChart>
                   </ResponsiveContainer>
                 </div>
@@ -825,14 +835,14 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Picos óptimos de publicación comunitaria
                 </p>
-                <div style={{ width: '100%', height: '200px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 210, minHeight: 210 }}>
+                  <ResponsiveContainer width="100%" height={210}>
                     <BarChart data={channelsData?.horas_pico || []} margin={{ top: 10, right: 10, left: -25, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="hora" stroke="var(--text-tertiary)" fontSize={9} tickLine={false} interval={3} />
                       <YAxis stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
-                      <Bar dataKey="interacciones" name="Interacciones" fill="var(--accent-cyan)" radius={[2, 2, 0, 0]} />
+                      <Bar dataKey="interacciones" name="Interacciones" fill={COLOR_CYAN} radius={[2, 2, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -862,7 +872,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         <td style={{ padding: '0.65rem 0.75rem', fontWeight: '600', color: 'var(--text-primary)' }}>{row.canal}</td>
                         <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)' }}>{row.usuarios}</td>
                         <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)' }}>{row.interacciones}</td>
-                        <td style={{ padding: '0.65rem 0.75rem', color: row.sentimiento > 0.3 ? 'var(--accent-emerald)' : 'var(--text-secondary)' }}>
+                        <td style={{ padding: '0.65rem 0.75rem', color: row.sentimiento > 0.3 ? COLOR_EMERALD : 'var(--text-secondary)' }}>
                           {row.sentimiento > 0 ? `+${row.sentimiento}` : row.sentimiento}
                         </td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)' }}>{formatCleanText(row.tipo_top)}</td>
@@ -892,8 +902,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Frecuencia de menciones temáticas en mensajes y publicaciones
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={topicsData?.temas || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="tema" tickFormatter={formatCleanText} stroke="var(--text-tertiary)" fontSize={10} tickLine={false} />
@@ -903,7 +913,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         formatter={(val) => [`${val} menciones`, 'Volumen']}
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
-                      <Bar dataKey="total" name="Menciones" fill="var(--accent-primary)" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="total" name="Menciones" fill={COLOR_PRIMARY} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -917,8 +927,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Balance de comentarios armónicos frente a fricciones o reportes
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={topicsData?.temas || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="tema" tickFormatter={formatCleanText} stroke="var(--text-tertiary)" fontSize={10} tickLine={false} />
@@ -928,8 +938,8 @@ export default function Dashboard({ user, token, onLogout }) {
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
                       <Legend wrapperStyle={{ fontSize: '11px' }} />
-                      <Bar dataKey="positivos" name="Favorables" fill="#10B981" radius={[4, 4, 0, 0]} />
-                      <Bar dataKey="negativos" name="Críticos y Quejas" fill="#F43F5E" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="positivos" name="Favorables" fill={COLOR_EMERALD} radius={[4, 4, 0, 0]} isAnimationActive={false} />
+                      <Bar dataKey="negativos" name="Críticos y Quejas" fill={COLOR_ROSE} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -947,8 +957,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Plataformas físicas empleadas por los miembros
                 </p>
-                <div style={{ width: '100%', height: '200px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 210, minHeight: 210 }}>
+                  <ResponsiveContainer width="100%" height={210}>
                     <PieChart>
                       <Pie
                         data={topicsData?.dispositivos || []}
@@ -959,6 +969,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         paddingAngle={3}
                         dataKey="total"
                         nameKey="dispositivo"
+                        isAnimationActive={false}
                       >
                         {(topicsData?.dispositivos || []).map((_, index) => (
                           <Cell key={`cell-${index}`} fill={PALETTE[index % PALETTE.length]} />
@@ -979,8 +990,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Tags asociados a interacciones analizadas
                 </p>
-                <div style={{ width: '100%', height: '200px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 210, minHeight: 210 }}>
+                  <ResponsiveContainer width="100%" height={210}>
                     <BarChart data={topicsData?.etiquetas || []} margin={{ top: 10, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="etiqueta" tickFormatter={formatCleanText} stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
@@ -989,7 +1000,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         labelFormatter={formatCleanText}
                         contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} 
                       />
-                      <Bar dataKey="total" name="Usos de etiqueta" fill="#8B5CF6" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="total" name="Usos de etiqueta" fill={COLOR_PURPLE} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -1072,7 +1083,7 @@ export default function Dashboard({ user, token, onLogout }) {
                           {formatCleanText(row.tema)}
                         </td>
                         <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)' }}>{row.volumen}</td>
-                        <td style={{ padding: '0.65rem 0.75rem', color: row.sentimiento > 0.3 ? 'var(--accent-emerald)' : row.sentimiento < 0 ? '#F43F5E' : 'var(--text-secondary)' }}>
+                        <td style={{ padding: '0.65rem 0.75rem', color: row.sentimiento > 0.3 ? COLOR_EMERALD : row.sentimiento < 0 ? COLOR_ROSE : 'var(--text-secondary)' }}>
                           {row.sentimiento > 0 ? `+${row.sentimiento}` : row.sentimiento}
                         </td>
                         <td style={{ padding: '0.65rem 0.75rem' }}>
@@ -1113,8 +1124,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Composición etaria de la comunidad según censo
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <PieChart>
                       <Pie
                         data={demographics?.edad || []}
@@ -1125,6 +1136,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         paddingAngle={3}
                         dataKey="total"
                         nameKey="rango"
+                        isAnimationActive={false}
                       >
                         {(demographics?.edad || []).map((_, index) => (
                           <Cell key={`cell-${index}`} fill={PALETTE[index % PALETTE.length]} />
@@ -1148,16 +1160,16 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Evolución histórica de registros incorporados en el padrón
                 </p>
-                <div style={{ width: '100%', height: '220px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <AreaChart data={demographics?.crecimiento_historico || []} margin={{ top: 10, right: 10, left: -10, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="año" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <YAxis stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
                       <Legend wrapperStyle={{ fontSize: '11px' }} />
-                      <Area type="monotone" dataKey="acumulado" name="Total Miembros Acumulados" stroke="#6366F1" fill="rgba(99, 102, 241, 0.2)" />
-                      <Area type="monotone" dataKey="nuevos" name="Nuevos Ingresos en el Año" stroke="#06B6D4" fill="rgba(6, 182, 212, 0.2)" />
+                      <Area type="monotone" dataKey="acumulado" name="Total Miembros Acumulados" stroke={COLOR_PRIMARY} fill="rgba(99, 102, 241, 0.2)" isAnimationActive={false} />
+                      <Area type="monotone" dataKey="nuevos" name="Nuevos Ingresos en el Año" stroke={COLOR_CYAN} fill="rgba(6, 182, 212, 0.2)" isAnimationActive={false} />
                     </AreaChart>
                   </ResponsiveContainer>
                 </div>
@@ -1175,14 +1187,14 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Temáticas principales de afinidad y consumo de la membresía
                 </p>
-                <div style={{ width: '100%', height: '230px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={demographics?.intereses || []} layout="vertical" margin={{ top: 5, right: 20, left: 60, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis type="number" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <YAxis dataKey="interes" type="category" stroke="var(--text-tertiary)" fontSize={10} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
-                      <Bar dataKey="total" name="Miembros" fill="#10B981" radius={[0, 4, 4, 0]} />
+                      <Bar dataKey="total" name="Miembros" fill={COLOR_EMERALD} radius={[0, 4, 4, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -1196,14 +1208,14 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Identidades y arquetipos representativos de la comunidad
                 </p>
-                <div style={{ width: '100%', height: '230px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 230, minHeight: 230 }}>
+                  <ResponsiveContainer width="100%" height={230}>
                     <BarChart data={demographics?.especies || []} margin={{ top: 5, right: 10, left: -20, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis dataKey="especie" stroke="var(--text-tertiary)" fontSize={10} tickLine={false} />
                       <YAxis stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
-                      <Bar dataKey="total" name="Avatares" fill="#EC4899" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="total" name="Avatares" fill="#EC4899" radius={[4, 4, 0, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -1228,14 +1240,14 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Distribución geográfica para la planificación de reuniones presenciales
                 </p>
-                <div style={{ width: '100%', height: '240px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 240, minHeight: 240 }}>
+                  <ResponsiveContainer width="100%" height={240}>
                     <BarChart data={demographics?.ciudades || []} layout="vertical" margin={{ top: 5, right: 20, left: 70, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--border-subtle)" />
                       <XAxis type="number" stroke="var(--text-tertiary)" fontSize={11} tickLine={false} />
                       <YAxis dataKey="ciudad" type="category" stroke="var(--text-tertiary)" fontSize={10} tickLine={false} />
                       <Tooltip contentStyle={{ backgroundColor: 'var(--bg-surface-elevated)', borderColor: 'var(--border-medium)', borderRadius: '6px', fontSize: '12px' }} />
-                      <Bar dataKey="miembros" name="Miembros censados" fill="var(--accent-primary)" radius={[0, 4, 4, 0]} />
+                      <Bar dataKey="miembros" name="Miembros censados" fill={COLOR_PRIMARY} radius={[0, 4, 4, 0]} isAnimationActive={false} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -1249,8 +1261,8 @@ export default function Dashboard({ user, token, onLogout }) {
                 <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
                   Agrupación por macro-regiones para giras y festivales
                 </p>
-                <div style={{ width: '100%', height: '240px' }}>
-                  <ResponsiveContainer width="100%" height="100%">
+                <div style={{ width: '100%', height: 240, minHeight: 240 }}>
+                  <ResponsiveContainer width="100%" height={240}>
                     <PieChart>
                       <Pie
                         data={demographics?.regiones || []}
@@ -1261,6 +1273,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         paddingAngle={3}
                         dataKey="miembros"
                         nameKey="region"
+                        isAnimationActive={false}
                       >
                         {(demographics?.regiones || []).map((_, index) => (
                           <Cell key={`cell-${index}`} fill={PALETTE[index % PALETTE.length]} />
@@ -1295,7 +1308,7 @@ export default function Dashboard({ user, token, onLogout }) {
                       <tr key={idx} style={{ borderBottom: '1px solid var(--border-subtle)' }}>
                         <td style={{ padding: '0.65rem 0.75rem', fontWeight: '600', color: 'var(--text-primary)' }}>{row.ciudad}</td>
                         <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)' }}>{row.miembros}</td>
-                        <td style={{ padding: '0.65rem 0.75rem', color: 'var(--accent-primary)', fontWeight: '500' }}>{row.aforo_esperado}</td>
+                        <td style={{ padding: '0.65rem 0.75rem', color: COLOR_PRIMARY, fontWeight: '500' }}>{row.aforo_esperado}</td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>{row.zona_horaria}</td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)' }}>{row.viabilidad}</td>
                       </tr>
@@ -1389,7 +1402,7 @@ export default function Dashboard({ user, token, onLogout }) {
                     {interactions.length > 0 ? (
                       interactions.map((it) => (
                         <tr key={it.id_interaccion} style={{ borderBottom: '1px solid var(--border-subtle)' }}>
-                          <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)', color: 'var(--accent-primary)', fontSize: '0.75rem' }}>
+                          <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)', color: COLOR_PRIMARY, fontSize: '0.75rem' }}>
                             {it.id_interaccion}
                           </td>
                           <td style={{ padding: '0.65rem 0.75rem', fontWeight: '500', color: 'var(--text-primary)' }}>
@@ -1401,7 +1414,7 @@ export default function Dashboard({ user, token, onLogout }) {
                           <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                             {it.texto || '—'}
                           </td>
-                          <td style={{ padding: '0.65rem 0.75rem', color: it.sentimiento > 0.2 ? 'var(--accent-emerald)' : it.sentimiento < -0.2 ? '#F43F5E' : 'var(--text-tertiary)', fontWeight: '600' }}>
+                          <td style={{ padding: '0.65rem 0.75rem', color: it.sentimiento > 0.2 ? COLOR_EMERALD : it.sentimiento < -0.2 ? COLOR_ROSE : 'var(--text-tertiary)', fontWeight: '600' }}>
                             {it.sentimiento > 0 ? `+${it.sentimiento}` : it.sentimiento}
                           </td>
                           <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)' }}>{it.reacciones_recibidas}</td>
@@ -1422,7 +1435,7 @@ export default function Dashboard({ user, token, onLogout }) {
             {/* Tabla 8: Auditoría de Registros en Cuarentena */}
             <div style={{ backgroundColor: 'var(--bg-surface)', border: '1px solid var(--border-subtle)', borderRadius: '8px', padding: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
-                <ShieldAlert size={16} color="#F43F5E" />
+                <ShieldAlert size={16} color={COLOR_ROSE} />
                 <h3 style={{ fontSize: '0.875rem', fontWeight: '600', color: 'var(--text-primary)' }}>
                   Auditoría de Cuarentena (Registros Aislados por Integridad Relacional)
                 </h3>
@@ -1449,7 +1462,7 @@ export default function Dashboard({ user, token, onLogout }) {
                         <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)', color: 'var(--text-tertiary)' }}>
                           {row.id_interaccion_origen || row.id_interaccion}
                         </td>
-                        <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)', color: '#F43F5E' }}>
+                        <td style={{ padding: '0.65rem 0.75rem', fontFamily: 'var(--font-mono)', color: COLOR_ROSE }}>
                           {row.id_usuario_referido || row.id_usuario}
                         </td>
                         <td style={{ padding: '0.65rem 0.75rem', color: 'var(--text-secondary)' }}>{row.canal}</td>
