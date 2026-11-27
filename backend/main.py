@@ -136,7 +136,7 @@ class InteractionCreate(BaseModel):
     texto: Optional[str] = Field(None, example="Gran exhibición de arte digital.")
     tema: str = Field(..., example="arte_comisiones")
     sentimiento: float = Field(..., ge=-1.0, le=1.0, example=0.85)
-    id_dispositivo: int = Field(1, example=1)
+    id_dispositivo: Optional[Union[int, str]] = Field(1, example=1)
     reacciones_recibidas: int = Field(0, ge=0, example=5)
     etiquetas: Optional[List[str]] = Field(default=[], example=["arte", "evento"])
 
@@ -738,6 +738,10 @@ async def create_interaction(item: InteractionCreate):
             raise HTTPException(status_code=409, detail=f"La interacción '{item.id_interaccion}' ya existe.")
 
         texto_limpio = item.texto.strip() if item.texto else None
+        try:
+            disp_id = int(str(item.id_dispositivo).replace("D", "").lstrip("0") or "1")
+        except Exception:
+            disp_id = 1
 
         cursor.execute(
             """
@@ -748,7 +752,7 @@ async def create_interaction(item: InteractionCreate):
             VALUES (?, ?, ?, SYSUTCDATETIME(), ?, ?, ?, ?, ?, 'es', ?)
             """,
             (
-                item.id_interaccion, item.id_usuario, item.id_dispositivo,
+                item.id_interaccion, item.id_usuario, disp_id,
                 item.canal, item.tipo, texto_limpio, item.tema,
                 item.sentimiento, item.reacciones_recibidas
             )
@@ -782,7 +786,7 @@ async def create_interaction(item: InteractionCreate):
         nueva_fila = pd.DataFrame([{
             "id_interaccion": item.id_interaccion,
             "id_usuario": item.id_usuario,
-            "id_dispositivo": item.id_dispositivo,
+            "id_dispositivo": disp_id,
             "fecha_hora": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
             "canal": item.canal,
             "tipo": item.tipo,
