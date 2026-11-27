@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy
+pyodbc>=5.0
+python-dotenv

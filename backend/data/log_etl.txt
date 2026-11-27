@@ -1,0 +1,30 @@
+2026-11-23 08:33:21,755 INFO Leidos 1068 usuarios y 1000 interacciones
+2026-11-23 08:33:21,762 INFO Etapa 1: duplicados -> {'usuarios_id_repetido': 0, 'usuarios_alias_repetido': 0, 'interacciones_id_repetido': 0, 'interacciones_contenido_repetido_aviso': 0}
+2026-11-23 08:33:21,798 INFO Etapa 2 (usuarios): nulos normalizados {'latitud': 275, 'longitud': 275} (total 550)
+2026-11-23 08:33:21,825 INFO Etapa 2 (interacciones): nulos normalizados {'texto': 144, 'pais': 173, 'estado': 173, 'ciudad': 173, 'etiquetas': 231} (total 894)
+2026-11-23 08:33:21,855 INFO Etapa 3: estandarizacion -> {'usuarios_valores_homologados': 0, 'interacciones_valores_homologados': 0, 'interacciones_con_varias_etiquetas': 516}
+2026-11-23 08:33:21,886 INFO Etapa 4: validacion de tipos -> {'usuarios_invalidos': 0, 'interacciones_invalidas': 0, 'longitud_texto_inconsistente': 144, 'usuarios_ultima_actividad_anterior_al_ingreso_aviso': 0}
+2026-11-23 08:33:21,891 INFO Etapa 5: referencias -> {'interacciones_con_usuario': 207, 'interacciones_huerfanas': 793, 'usuarios_distintos_huerfanos': 614, 'usuarios_distintos_referenciados': 750}
+2026-11-23 08:33:21,902 INFO Etapa 6: privacidad -> {'usuarios_sin_consentimiento': 171, 'usuarios_ubicacion_removida': 171, 'usuarios_con_consentimiento_sin_ubicacion_completa': 0, 'ubicaciones_persistidas': 897, 'coordenadas_persistidas': 793, 'interacciones_de_usuarios_sin_consentimiento_con_geografia': 0, 'interacciones_con_geografia_distinta_al_padron': 0, 'interacciones_aceptadas_con_geografia_propia': 181, 'huerfanas_con_geografia_descartada': 646}
+2026-11-23 08:33:21,919 INFO Etapa 7: salida\usuarios.csv -> 1068 filas
+2026-11-23 08:33:21,926 INFO Etapa 7: salida\usuarios_ubicacion.csv -> 897 filas
+2026-11-23 08:33:21,928 INFO Etapa 7: salida\dispositivos.csv -> 4 filas
+2026-11-23 08:33:21,929 INFO Etapa 7: salida\etiquetas.csv -> 7 filas
+2026-11-23 08:33:21,931 INFO Etapa 7: salida\interacciones.csv -> 207 filas
+2026-11-23 08:33:21,932 INFO Etapa 7: salida\interaccion_etiqueta.csv -> 318 filas
+2026-11-23 08:33:21,942 INFO Etapa 7: salida\interacciones_cuarentena.csv -> 793 filas
+2026-11-23 08:33:21,943 INFO Etapa 7: salida\bitacora_etl.csv -> 2 filas
+2026-11-23 08:33:21,944 INFO Etapa 7: salida\rechazados_usuarios.csv -> 0 filas
+2026-11-23 08:33:21,945 INFO Etapa 7: salida\rechazados_interacciones_duplicadas.csv -> 0 filas
+2026-11-23 08:33:23,961 INFO Esquema verificado/creado desde C:\Users\jorge\Downloads\Comunity 360\etl_community360\schema_azure.sql
+2026-11-23 08:33:24,606 INFO Tablas vaciadas para una carga limpia
+2026-11-23 08:33:32,535 INFO Carga dispositivos               esperado=4     en la base=4
+2026-11-23 08:33:32,615 INFO Carga etiquetas                  esperado=7     en la base=7
+2026-11-23 08:33:32,692 INFO Carga usuarios                   esperado=1068  en la base=1068
+2026-11-23 08:33:32,768 INFO Carga usuarios_ubicacion         esperado=897   en la base=897
+2026-11-23 08:33:32,845 INFO Carga bitacora_etl               esperado=2     en la base=2
+2026-11-23 08:33:32,922 INFO Carga interacciones              esperado=207   en la base=207
+2026-11-23 08:33:32,999 INFO Carga interaccion_etiqueta       esperado=318   en la base=318
+2026-11-23 08:33:33,078 INFO Carga interacciones_cuarentena   esperado=793   en la base=793
+2026-11-23 08:33:33,162 INFO Usuarios sin consentimiento con ubicacion guardada: 0
+2026-11-23 08:33:33,243 INFO Etapa 8: carga confirmada (commit)

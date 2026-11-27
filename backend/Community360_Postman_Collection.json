@@ -1,0 +1,161 @@
+{
+  "info": {
+    "name": "Community 360 - API REST & WebSockets (Fases 4 y 5)",
+    "_postman_id": "c360-api-collection-2026",
+    "description": "Colección completa para demostración de las Fases 4 y 5. Permite enviar peticiones desde Postman para observar cambios en tiempo real vía WebSockets en el Dashboard de React sin recargar la página.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Autenticación - Login (Obtener Token JWT)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"Admin123!\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/login",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "auth", "login"]
+        },
+        "description": "Valida credenciales contra dbo.auth_usuarios en Azure SQL y devuelve el token JWT."
+      }
+    },
+    {
+      "name": "2. Crear Interacción Válida (POST) -> Dispara WebSocket",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id_interaccion\": \"I0010001\",\n  \"id_usuario\": \"U000001\",\n  \"canal\": \"Discord\",\n  \"tipo\": \"mensaje\",\n  \"texto\": \"¡Hola comunidad! Estamos transmitiendo en vivo la muestra de arte digital.\",\n  \"tema\": \"arte_comisiones\",\n  \"sentimiento\": 0.92,\n  \"id_dispositivo\": 1,\n  \"reacciones_recibidas\": 15,\n  \"etiquetas\": [\"arte\", \"evento\"]\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/interacciones",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "interacciones"]
+        },
+        "description": "Inserta una nueva interacción en Azure SQL y emite el evento INTERACTION_CREATED por WebSocket."
+      }
+    },
+    {
+      "name": "3. Error 400 - Usuario Inexistente (Integridad Referencial)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id_interaccion\": \"I0010002\",\n  \"id_usuario\": \"U999999\",\n  \"canal\": \"Telegram\",\n  \"tipo\": \"mensaje\",\n  \"texto\": \"Este mensaje fallará porque el usuario no existe.\",\n  \"tema\": \"general\",\n  \"sentimiento\": 0.0,\n  \"id_dispositivo\": 1,\n  \"reacciones_recibidas\": 0\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/interacciones",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "interacciones"]
+        },
+        "description": "Demuestra la validación de integridad referencial: rechaza la petición con código HTTP 400 Bad Request."
+      }
+    },
+    {
+      "name": "4. Modificar Interacción (PUT) -> Dispara WebSocket",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"texto\": \"Texto actualizado desde Postman para demostración en tiempo real.\",\n  \"sentimiento\": 0.98,\n  \"reacciones_recibidas\": 42\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/interacciones/I0010001",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "interacciones", "I0010001"]
+        },
+        "description": "Actualiza la interacción y emite INTERACTION_UPDATED por WebSocket para que el dashboard cambie en vivo."
+      }
+    },
+    {
+      "name": "5. Eliminar Interacción (DELETE) -> Dispara WebSocket",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/interacciones/I0010001",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "interacciones", "I0010001"]
+        },
+        "description": "Elimina la interacción y emite INTERACTION_DELETED por WebSocket, recalculando las estadísticas del dashboard."
+      }
+    },
+    {
+      "name": "6. Consultar Histórico de Interacciones (GET Paginado)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/interacciones?limit=10&offset=0",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "interacciones"],
+          "query": [
+            {
+              "key": "limit",
+              "value": "10"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        },
+        "description": "Consulta histórica de interacciones almacenadas en Azure SQL con paginación."
+      }
+    },
+    {
+      "name": "7. Resumen de KPIs y Métricas Analíticas (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/dashboard/summary",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8000",
+          "path": ["api", "dashboard", "summary"]
+        },
+        "description": "Consulta indicadores clave agregados directamente desde Azure SQL."
+      }
+    }
+  ]
+}

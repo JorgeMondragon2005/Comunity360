@@ -1,0 +1,898 @@
+id_usuario,consentimiento_datos,pais,estado,ciudad,latitud,longitud,zona_horaria
+U000001,1,México,Yucatán,Mérida,20.936,-89.6843,America/Merida
+U000002,1,México,Jalisco,Guadalajara,20.6824,-103.426,America/Mexico_City
+U000003,1,México,Nuevo León,Monterrey,25.7209,-100.236,America/Monterrey
+U000005,1,México,Nuevo León,Monterrey,,,America/Monterrey
+U000006,1,México,Yucatán,Mérida,20.8922,-89.7,America/Merida
+U000007,1,México,Campeche,Campeche,19.791,-90.5143,America/Merida
+U000008,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000009,1,México,Jalisco,Guadalajara,20.7242,-103.3577,America/Mexico_City
+U000010,1,Argentina,Buenos Aires,Buenos Aires,-34.6004,-58.3352,America/Argentina/Buenos_Aires
+U000012,1,México,Quintana Roo,Cancún,21.1834,-86.913,America/Cancun
+U000013,1,Perú,Lima,Lima,-12.0328,-77.0152,America/Lima
+U000014,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000015,1,México,Tabasco,Villahermosa,17.9715,-92.9717,America/Mexico_City
+U000016,1,México,Quintana Roo,Cancún,21.0861,-86.7914,America/Cancun
+U000019,1,Argentina,Buenos Aires,Buenos Aires,-34.5852,-58.334,America/Argentina/Buenos_Aires
+U000020,1,México,Jalisco,Guadalajara,20.6132,-103.4255,America/Mexico_City
+U000021,1,México,Tabasco,Villahermosa,17.9989,-92.9705,America/Mexico_City
+U000022,1,México,Jalisco,Guadalajara,20.719,-103.3948,America/Mexico_City
+U000024,1,México,Nuevo León,Monterrey,25.5996,-100.326,America/Monterrey
+U000025,1,México,Yucatán,Mérida,,,America/Merida
+U000026,1,México,CDMX,Ciudad de México,19.5081,-99.0643,America/Mexico_City
+U000027,1,México,Querétaro,Querétaro,20.6481,-100.3539,America/Mexico_City
+U000028,1,Colombia,Cundinamarca,Bogotá,4.7689,-74.0491,America/Bogota
+U000029,1,México,CDMX,Ciudad de México,19.5068,-99.0934,America/Mexico_City
+U000030,1,México,Yucatán,Mérida,20.9774,-89.6954,America/Merida
+U000031,1,México,Nuevo León,Monterrey,25.7233,-100.3627,America/Monterrey
+U000033,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000034,1,México,Yucatán,Mérida,,,America/Merida
+U000035,1,México,Yucatán,Mérida,21.0098,-89.6886,America/Merida
+U000037,1,México,Yucatán,Mérida,20.9247,-89.6878,America/Merida
+U000038,1,México,Yucatán,Mérida,,,America/Merida
+U000039,1,España,Comunidad de Madrid,Madrid,40.4521,-3.6926,Europe/Madrid
+U000040,1,México,Puebla,Puebla,19.1174,-98.1751,America/Mexico_City
+U000041,1,México,Tabasco,Villahermosa,17.967,-92.8912,America/Mexico_City
+U000043,1,México,Puebla,Puebla,19.031,-98.2691,America/Mexico_City
+U000044,1,México,Veracruz,Veracruz,19.2288,-96.1036,America/Mexico_City
+U000045,1,México,Querétaro,Querétaro,20.6172,-100.45,America/Mexico_City
+U000047,1,México,Tabasco,Villahermosa,18.0402,-92.9403,America/Mexico_City
+U000048,1,México,Yucatán,Mérida,20.9904,-89.6841,America/Merida
+U000050,1,México,Yucatán,Mérida,20.9313,-89.5718,America/Merida
+U000051,1,México,Tabasco,Villahermosa,18.0282,-92.8709,America/Mexico_City
+U000052,1,México,Nuevo León,Monterrey,25.6935,-100.292,America/Monterrey
+U000053,1,Colombia,Cundinamarca,Bogotá,4.7531,-74.0809,America/Bogota
+U000054,1,México,CDMX,Ciudad de México,19.4612,-99.1993,America/Mexico_City
+U000055,1,Colombia,Cundinamarca,Bogotá,,,America/Bogota
+U000056,1,México,Yucatán,Mérida,21.0004,-89.695,America/Merida
+U000057,1,México,Jalisco,Guadalajara,20.6303,-103.4108,America/Mexico_City
+U000058,1,México,CDMX,Ciudad de México,19.3989,-99.1671,America/Mexico_City
+U000060,1,México,CDMX,Ciudad de México,19.36,-99.1058,America/Mexico_City
+U000061,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000062,1,México,CDMX,Ciudad de México,19.3982,-99.1608,America/Mexico_City
+U000063,1,México,Nuevo León,Monterrey,25.7269,-100.2717,America/Monterrey
+U000064,1,México,Campeche,Campeche,19.8917,-90.4678,America/Merida
+U000066,1,Estados Unidos,Texas,Houston,29.8368,-95.4431,America/Chicago
+U000067,1,México,Yucatán,Mérida,20.9573,-89.5863,America/Merida
+U000068,1,México,CDMX,Ciudad de México,19.4901,-99.1312,America/Mexico_City
+U000069,1,México,CDMX,Ciudad de México,19.4313,-99.0924,America/Mexico_City
+U000072,1,México,Guanajuato,León,21.1569,-101.6456,America/Mexico_City
+U000074,1,México,CDMX,Ciudad de México,19.4253,-99.0594,America/Mexico_City
+U000076,1,México,Puebla,Puebla,18.9716,-98.1769,America/Mexico_City
+U000077,1,México,CDMX,Ciudad de México,19.375,-99.1533,America/Mexico_City
+U000078,1,México,Yucatán,Mérida,20.9263,-89.5721,America/Merida
+U000079,1,México,CDMX,Ciudad de México,19.391,-99.089,America/Mexico_City
+U000081,1,España,Comunidad de Madrid,Madrid,40.385,-3.7342,Europe/Madrid
+U000082,1,Argentina,Buenos Aires,Buenos Aires,-34.6146,-58.4117,America/Argentina/Buenos_Aires
+U000083,1,México,Baja California,Tijuana,32.5371,-117.1153,America/Tijuana
+U000084,1,México,Yucatán,Mérida,20.9342,-89.6574,America/Merida
+U000085,1,México,Nuevo León,Monterrey,25.6867,-100.2848,America/Monterrey
+U000086,1,México,Yucatán,Mérida,20.9175,-89.6095,America/Merida
+U000087,1,México,Yucatán,Mérida,21.0175,-89.5867,America/Merida
+U000089,1,México,Yucatán,Mérida,21.0145,-89.5513,America/Merida
+U000091,1,México,Jalisco,Guadalajara,20.6902,-103.3955,America/Mexico_City
+U000092,1,México,Jalisco,Guadalajara,20.6735,-103.3734,America/Mexico_City
+U000093,1,México,Jalisco,Guadalajara,20.6563,-103.3683,America/Mexico_City
+U000094,1,México,Baja California,Tijuana,32.5207,-117.034,America/Tijuana
+U000095,1,México,Yucatán,Mérida,20.9545,-89.5784,America/Merida
+U000096,1,México,Jalisco,Guadalajara,20.6777,-103.4095,America/Mexico_City
+U000097,1,México,CDMX,Ciudad de México,19.4536,-99.1594,America/Mexico_City
+U000098,1,México,Jalisco,Guadalajara,20.7328,-103.3882,America/Mexico_City
+U000099,1,México,Nuevo León,Monterrey,25.6687,-100.3089,America/Monterrey
+U000100,1,México,Nuevo León,Monterrey,25.6403,-100.3702,America/Monterrey
+U000101,1,México,Yucatán,Mérida,21.0407,-89.5565,America/Merida
+U000102,1,México,CDMX,Ciudad de México,19.398,-99.1761,America/Mexico_City
+U000103,1,Argentina,Buenos Aires,Buenos Aires,-34.6218,-58.3078,America/Argentina/Buenos_Aires
+U000104,1,México,Yucatán,Mérida,,,America/Merida
+U000105,1,México,Veracruz,Veracruz,19.2441,-96.1381,America/Mexico_City
+U000106,1,México,Puebla,Puebla,19.0952,-98.1852,America/Mexico_City
+U000107,1,México,Querétaro,Querétaro,20.6093,-100.4396,America/Mexico_City
+U000108,1,Perú,Lima,Lima,-12.0795,-77.0365,America/Lima
+U000109,1,Estados Unidos,California,Los Ángeles,34.0008,-118.2399,America/Los_Angeles
+U000110,1,México,Nuevo León,Monterrey,25.6151,-100.3757,America/Monterrey
+U000111,1,Estados Unidos,California,Los Ángeles,34.0563,-118.2278,America/Los_Angeles
+U000113,1,México,Nuevo León,Monterrey,25.6506,-100.3611,America/Monterrey
+U000114,1,México,CDMX,Ciudad de México,19.3522,-99.0794,America/Mexico_City
+U000115,1,México,Yucatán,Mérida,21.011,-89.6581,America/Merida
+U000116,1,México,Veracruz,Veracruz,19.1396,-96.1303,America/Mexico_City
+U000117,1,México,Yucatán,Mérida,,,America/Merida
+U000118,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000119,1,Perú,Lima,Lima,-12.0622,-77.0435,America/Lima
+U000120,1,México,CDMX,Ciudad de México,19.4446,-99.1465,America/Mexico_City
+U000121,1,México,CDMX,Ciudad de México,19.4612,-99.1896,America/Mexico_City
+U000122,1,México,Querétaro,Querétaro,20.6358,-100.4084,America/Mexico_City
+U000123,1,México,Nuevo León,Monterrey,25.7209,-100.3174,America/Monterrey
+U000124,1,México,Puebla,Puebla,19.0399,-98.2598,America/Mexico_City
+U000125,1,México,Oaxaca,Oaxaca,,,America/Mexico_City
+U000127,1,México,Oaxaca,Oaxaca,17.1115,-96.7929,America/Mexico_City
+U000128,1,Estados Unidos,California,Los Ángeles,34.1297,-118.2718,America/Los_Angeles
+U000129,1,México,Campeche,Campeche,19.8219,-90.6016,America/Merida
+U000130,1,Argentina,Buenos Aires,Buenos Aires,-34.5438,-58.3515,America/Argentina/Buenos_Aires
+U000131,1,Argentina,Buenos Aires,Buenos Aires,-34.5238,-58.4247,America/Argentina/Buenos_Aires
+U000132,1,Colombia,Cundinamarca,Bogotá,4.64,-74.0662,America/Bogota
+U000133,1,México,Tabasco,Villahermosa,17.9858,-92.9374,America/Mexico_City
+U000134,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000135,1,Argentina,Buenos Aires,Buenos Aires,-34.6653,-58.3681,America/Argentina/Buenos_Aires
+U000136,1,México,Nuevo León,Monterrey,25.7059,-100.2646,America/Monterrey
+U000138,1,México,Querétaro,Querétaro,,,America/Mexico_City
+U000141,1,México,Nuevo León,Monterrey,25.6206,-100.2384,America/Monterrey
+U000142,1,México,CDMX,Ciudad de México,19.4619,-99.1486,America/Mexico_City
+U000143,1,México,Jalisco,Guadalajara,20.6201,-103.3768,America/Mexico_City
+U000144,1,México,Veracruz,Veracruz,,,America/Mexico_City
+U000145,1,México,CDMX,Ciudad de México,19.4171,-99.0623,America/Mexico_City
+U000146,1,México,Quintana Roo,Cancún,21.2029,-86.7812,America/Cancun
+U000147,1,México,CDMX,Ciudad de México,19.4125,-99.0966,America/Mexico_City
+U000148,1,México,Yucatán,Mérida,20.9861,-89.6954,America/Merida
+U000149,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000150,1,México,Veracruz,Veracruz,19.2188,-96.1649,America/Mexico_City
+U000152,1,México,Tabasco,Villahermosa,18.006,-92.9163,America/Mexico_City
+U000153,1,México,Nuevo León,Monterrey,25.6167,-100.3251,America/Monterrey
+U000155,1,México,Chihuahua,Chihuahua,28.5918,-106.1326,America/Chihuahua
+U000156,1,México,Oaxaca,Oaxaca,17.1007,-96.7459,America/Mexico_City
+U000157,1,México,Quintana Roo,Cancún,21.1679,-86.9111,America/Cancun
+U000158,1,México,Querétaro,Querétaro,20.5435,-100.4429,America/Mexico_City
+U000159,1,México,Quintana Roo,Cancún,21.1161,-86.8681,America/Cancun
+U000161,1,México,Jalisco,Guadalajara,20.7001,-103.3071,America/Mexico_City
+U000162,1,México,Oaxaca,Oaxaca,17.1283,-96.7542,America/Mexico_City
+U000163,1,México,Yucatán,Mérida,20.9862,-89.5746,America/Merida
+U000164,1,México,CDMX,Ciudad de México,19.4843,-99.1678,America/Mexico_City
+U000165,1,Estados Unidos,Texas,Houston,29.6884,-95.3278,America/Chicago
+U000166,1,México,Yucatán,Mérida,20.9535,-89.5595,America/Merida
+U000167,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000168,1,México,Nuevo León,Monterrey,25.6766,-100.2474,America/Monterrey
+U000169,1,México,Veracruz,Veracruz,19.1695,-96.1492,America/Mexico_City
+U000170,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000171,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000172,1,Colombia,Cundinamarca,Bogotá,4.752,-74.0229,America/Bogota
+U000173,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000174,1,México,Yucatán,Mérida,21.028,-89.5914,America/Merida
+U000175,1,México,Tabasco,Villahermosa,17.996,-92.9836,America/Mexico_City
+U000176,1,Perú,Lima,Lima,,,America/Lima
+U000177,1,México,Querétaro,Querétaro,20.6502,-100.3373,America/Mexico_City
+U000178,1,México,Jalisco,Guadalajara,20.7348,-103.3201,America/Mexico_City
+U000179,1,México,Nuevo León,Monterrey,25.6643,-100.3319,America/Monterrey
+U000180,1,México,Tabasco,Villahermosa,,,America/Mexico_City
+U000181,1,México,Yucatán,Mérida,21.0148,-89.669,America/Merida
+U000182,1,México,CDMX,Ciudad de México,19.3811,-99.135,America/Mexico_City
+U000184,1,México,Jalisco,Guadalajara,20.7253,-103.2834,America/Mexico_City
+U000185,1,México,Yucatán,Mérida,21.0026,-89.6092,America/Merida
+U000186,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000187,1,México,Tabasco,Villahermosa,,,America/Mexico_City
+U000189,1,México,Nuevo León,Monterrey,,,America/Monterrey
+U000190,1,México,Veracruz,Veracruz,19.1969,-96.1389,America/Mexico_City
+U000191,1,México,Jalisco,Guadalajara,20.6843,-103.3012,America/Mexico_City
+U000192,1,México,Nuevo León,Monterrey,25.707,-100.2991,America/Monterrey
+U000193,1,México,Querétaro,Querétaro,20.5497,-100.4248,America/Mexico_City
+U000195,1,México,Jalisco,Guadalajara,20.6329,-103.3504,America/Mexico_City
+U000198,1,México,Nuevo León,Monterrey,25.7304,-100.3555,America/Monterrey
+U000199,1,México,Yucatán,Mérida,21.0217,-89.589,America/Merida
+U000200,1,Colombia,Cundinamarca,Bogotá,4.7622,-74.0321,America/Bogota
+U000201,1,México,Quintana Roo,Cancún,21.2047,-86.854,America/Cancun
+U000202,1,México,Yucatán,Mérida,20.911,-89.6084,America/Merida
+U000204,1,Estados Unidos,Texas,Houston,29.8383,-95.3635,America/Chicago
+U000206,1,México,Tabasco,Villahermosa,18.0401,-92.9615,America/Mexico_City
+U000208,1,México,Nuevo León,Monterrey,,,America/Monterrey
+U000210,1,México,Guanajuato,León,21.068,-101.7362,America/Mexico_City
+U000212,1,México,Veracruz,Veracruz,19.1861,-96.1921,America/Mexico_City
+U000213,1,México,Puebla,Puebla,,,America/Mexico_City
+U000214,1,Colombia,Cundinamarca,Bogotá,4.6693,-74.0379,America/Bogota
+U000215,1,México,Guanajuato,León,21.0661,-101.6443,America/Mexico_City
+U000216,1,México,CDMX,Ciudad de México,19.4645,-99.1801,America/Mexico_City
+U000219,1,México,Jalisco,Guadalajara,20.6309,-103.3502,America/Mexico_City
+U000220,1,México,CDMX,Ciudad de México,19.4767,-99.1936,America/Mexico_City
+U000222,1,México,Yucatán,Mérida,21.0301,-89.5974,America/Merida
+U000223,1,México,CDMX,Ciudad de México,19.4343,-99.1937,America/Mexico_City
+U000224,1,Estados Unidos,California,Los Ángeles,34.0048,-118.3005,America/Los_Angeles
+U000225,1,México,CDMX,Ciudad de México,19.3611,-99.0939,America/Mexico_City
+U000226,1,Colombia,Cundinamarca,Bogotá,,,America/Bogota
+U000227,1,México,Yucatán,Mérida,20.933,-89.6961,America/Merida
+U000229,1,México,Yucatán,Mérida,21.0371,-89.6394,America/Merida
+U000230,1,México,CDMX,Ciudad de México,19.4294,-99.0535,America/Mexico_City
+U000231,1,México,Guanajuato,León,21.1483,-101.6022,America/Mexico_City
+U000233,1,Estados Unidos,Texas,Houston,29.7828,-95.386,America/Chicago
+U000234,1,México,Yucatán,Mérida,20.8924,-89.5716,America/Merida
+U000235,1,México,Veracruz,Veracruz,,,America/Mexico_City
+U000236,1,México,Tabasco,Villahermosa,18.0553,-92.9714,America/Mexico_City
+U000237,1,México,Nuevo León,Monterrey,25.7378,-100.2588,America/Monterrey
+U000238,1,México,Quintana Roo,Cancún,21.1799,-86.9084,America/Cancun
+U000239,1,Perú,Lima,Lima,-12.1236,-76.982,America/Lima
+U000240,1,Argentina,Buenos Aires,Buenos Aires,-34.6497,-58.4476,America/Argentina/Buenos_Aires
+U000241,1,México,Tabasco,Villahermosa,18.0138,-92.8881,America/Mexico_City
+U000243,1,México,Oaxaca,Oaxaca,17.0305,-96.6493,America/Mexico_City
+U000246,1,México,Guanajuato,León,21.0577,-101.6823,America/Mexico_City
+U000247,1,México,CDMX,Ciudad de México,19.4089,-99.1643,America/Mexico_City
+U000248,1,México,Jalisco,Guadalajara,20.6515,-103.2707,America/Mexico_City
+U000249,1,México,Quintana Roo,Cancún,21.2052,-86.7723,America/Cancun
+U000250,1,México,Nuevo León,Monterrey,25.7184,-100.3279,America/Monterrey
+U000251,1,México,Oaxaca,Oaxaca,17.0563,-96.6986,America/Mexico_City
+U000252,1,Perú,Lima,Lima,-12.0979,-77.0356,America/Lima
+U000253,1,México,Campeche,Campeche,19.7971,-90.4688,America/Merida
+U000255,1,México,CDMX,Ciudad de México,19.4415,-99.1941,America/Mexico_City
+U000256,1,México,CDMX,Ciudad de México,19.3787,-99.0831,America/Mexico_City
+U000257,1,México,Baja California,Tijuana,32.4889,-117.0967,America/Tijuana
+U000258,1,México,Nuevo León,Monterrey,25.7434,-100.3196,America/Monterrey
+U000259,1,México,Jalisco,Guadalajara,20.7164,-103.321,America/Mexico_City
+U000261,1,España,Comunidad de Madrid,Madrid,40.4615,-3.7183,Europe/Madrid
+U000262,1,México,Yucatán,Mérida,20.9092,-89.689,America/Merida
+U000263,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000264,1,México,Jalisco,Guadalajara,20.7055,-103.4028,America/Mexico_City
+U000265,1,México,Yucatán,Mérida,20.9104,-89.6563,America/Merida
+U000266,1,México,Quintana Roo,Cancún,21.1329,-86.8321,America/Cancun
+U000267,1,Colombia,Cundinamarca,Bogotá,4.7264,-74.144,America/Bogota
+U000268,1,México,Nuevo León,Monterrey,25.6954,-100.3574,America/Monterrey
+U000269,1,México,Jalisco,Guadalajara,20.7247,-103.3816,America/Mexico_City
+U000270,1,Chile,Región Metropolitana,Santiago,-33.3879,-70.6274,America/Santiago
+U000271,1,México,Campeche,Campeche,19.848,-90.542,America/Merida
+U000272,1,Estados Unidos,California,Los Ángeles,33.9849,-118.1922,America/Los_Angeles
+U000273,1,México,Quintana Roo,Cancún,21.2113,-86.8485,America/Cancun
+U000274,1,México,Campeche,Campeche,19.8364,-90.5873,America/Merida
+U000275,1,México,CDMX,Ciudad de México,19.4934,-99.1942,America/Mexico_City
+U000276,1,Chile,Región Metropolitana,Santiago,-33.4304,-70.6858,America/Santiago
+U000277,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000278,1,México,Jalisco,Guadalajara,20.6325,-103.3802,America/Mexico_City
+U000279,1,México,CDMX,Ciudad de México,19.4814,-99.0842,America/Mexico_City
+U000280,1,México,CDMX,Ciudad de México,19.4026,-99.0562,America/Mexico_City
+U000281,1,México,Jalisco,Guadalajara,20.7412,-103.3751,America/Mexico_City
+U000282,1,México,Nuevo León,Monterrey,25.6243,-100.3386,America/Monterrey
+U000284,1,México,Puebla,Puebla,18.9892,-98.1203,America/Mexico_City
+U000285,1,México,CDMX,Ciudad de México,19.4723,-99.1334,America/Mexico_City
+U000286,1,Colombia,Cundinamarca,Bogotá,4.7619,-74.0089,America/Bogota
+U000288,1,México,Puebla,Puebla,19.0908,-98.172,America/Mexico_City
+U000290,1,México,CDMX,Ciudad de México,19.4132,-99.1847,America/Mexico_City
+U000291,1,México,Baja California,Tijuana,,,America/Tijuana
+U000293,1,México,CDMX,Ciudad de México,19.5036,-99.1856,America/Mexico_City
+U000294,1,México,CDMX,Ciudad de México,19.4896,-99.1628,America/Mexico_City
+U000295,1,México,Jalisco,Guadalajara,20.6763,-103.3835,America/Mexico_City
+U000296,1,México,Querétaro,Querétaro,20.5898,-100.3495,America/Mexico_City
+U000297,1,México,Nuevo León,Monterrey,25.7298,-100.3127,America/Monterrey
+U000298,1,México,Yucatán,Mérida,21.0168,-89.634,America/Merida
+U000299,1,México,Tabasco,Villahermosa,17.9867,-92.8772,America/Mexico_City
+U000300,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000301,1,México,CDMX,Ciudad de México,19.4738,-99.1077,America/Mexico_City
+U000302,1,México,Nuevo León,Monterrey,25.641,-100.3373,America/Monterrey
+U000303,1,México,Querétaro,Querétaro,20.6614,-100.4602,America/Mexico_City
+U000304,1,México,CDMX,Ciudad de México,19.3903,-99.1974,America/Mexico_City
+U000305,1,México,Querétaro,Querétaro,20.6446,-100.3987,America/Mexico_City
+U000306,1,México,Jalisco,Guadalajara,20.6015,-103.2842,America/Mexico_City
+U000307,1,Perú,Lima,Lima,-12.0184,-77.0424,America/Lima
+U000308,1,México,CDMX,Ciudad de México,19.4457,-99.0987,America/Mexico_City
+U000309,1,México,CDMX,Ciudad de México,19.4067,-99.0794,America/Mexico_City
+U000311,1,México,Jalisco,Guadalajara,20.721,-103.3696,America/Mexico_City
+U000312,1,México,Jalisco,Guadalajara,20.6357,-103.2802,America/Mexico_City
+U000313,1,México,CDMX,Ciudad de México,19.4393,-99.1043,America/Mexico_City
+U000314,1,México,Baja California,Tijuana,32.5754,-117.0511,America/Tijuana
+U000315,1,México,Tabasco,Villahermosa,18.0252,-92.9698,America/Mexico_City
+U000316,1,México,Puebla,Puebla,18.9616,-98.2461,America/Mexico_City
+U000317,1,México,Baja California,Tijuana,32.4707,-116.9888,America/Tijuana
+U000318,1,México,CDMX,Ciudad de México,19.4079,-99.0817,America/Mexico_City
+U000319,1,España,Comunidad de Madrid,Madrid,40.3429,-3.6657,Europe/Madrid
+U000321,1,México,Yucatán,Mérida,20.9701,-89.6265,America/Merida
+U000322,1,México,Yucatán,Mérida,20.9947,-89.6612,America/Merida
+U000323,1,México,Yucatán,Mérida,20.9748,-89.6338,America/Merida
+U000324,1,México,Veracruz,Veracruz,19.14,-96.1039,America/Mexico_City
+U000326,1,México,Nuevo León,Monterrey,25.6936,-100.3424,America/Monterrey
+U000327,1,España,Comunidad de Madrid,Madrid,40.4919,-3.728,Europe/Madrid
+U000328,1,Argentina,Buenos Aires,Buenos Aires,-34.5532,-58.321,America/Argentina/Buenos_Aires
+U000329,1,México,Yucatán,Mérida,20.9503,-89.6153,America/Merida
+U000330,1,México,Querétaro,Querétaro,20.5967,-100.372,America/Mexico_City
+U000331,1,México,Nuevo León,Monterrey,25.6329,-100.3146,America/Monterrey
+U000333,1,México,Baja California,Tijuana,32.494,-116.9727,America/Tijuana
+U000334,1,México,Campeche,Campeche,19.7981,-90.5094,America/Merida
+U000335,1,México,Puebla,Puebla,,,America/Mexico_City
+U000336,1,México,Jalisco,Guadalajara,20.5968,-103.3924,America/Mexico_City
+U000337,1,México,Yucatán,Mérida,20.9228,-89.5418,America/Merida
+U000338,1,México,Quintana Roo,Cancún,21.0949,-86.9184,America/Cancun
+U000339,1,México,Nuevo León,Monterrey,25.6527,-100.2756,America/Monterrey
+U000340,1,México,Nuevo León,Monterrey,25.6903,-100.2563,America/Monterrey
+U000341,1,México,Jalisco,Guadalajara,20.645,-103.2954,America/Mexico_City
+U000342,1,México,CDMX,Ciudad de México,19.492,-99.1525,America/Mexico_City
+U000343,1,México,Nuevo León,Monterrey,25.6379,-100.2552,America/Monterrey
+U000344,1,Perú,Lima,Lima,-12.004,-77.0414,America/Lima
+U000345,1,México,Baja California,Tijuana,32.497,-116.9776,America/Tijuana
+U000346,1,México,Puebla,Puebla,19.0943,-98.2656,America/Mexico_City
+U000347,1,México,Oaxaca,Oaxaca,17.0001,-96.7573,America/Mexico_City
+U000348,1,México,Baja California,Tijuana,,,America/Tijuana
+U000349,1,México,Jalisco,Guadalajara,20.6313,-103.3222,America/Mexico_City
+U000350,1,México,Yucatán,Mérida,21.0282,-89.5406,America/Merida
+U000351,1,España,Comunidad de Madrid,Madrid,40.3735,-3.6508,Europe/Madrid
+U000352,1,Estados Unidos,California,Los Ángeles,33.9998,-118.2464,America/Los_Angeles
+U000353,1,México,Yucatán,Mérida,20.9094,-89.5608,America/Merida
+U000354,1,México,Querétaro,Querétaro,20.5283,-100.4349,America/Mexico_City
+U000357,1,México,Campeche,Campeche,,,America/Merida
+U000358,1,México,Chihuahua,Chihuahua,28.5953,-106.1432,America/Chihuahua
+U000359,1,México,Yucatán,Mérida,20.9839,-89.68,America/Merida
+U000361,1,México,Nuevo León,Monterrey,25.6092,-100.2911,America/Monterrey
+U000362,1,México,Campeche,Campeche,19.8565,-90.4503,America/Merida
+U000363,1,México,CDMX,Ciudad de México,19.4422,-99.1757,America/Mexico_City
+U000364,1,México,Baja California,Tijuana,32.4805,-117.075,America/Tijuana
+U000365,1,México,Guanajuato,León,21.0814,-101.617,America/Mexico_City
+U000366,1,México,CDMX,Ciudad de México,19.3861,-99.085,America/Mexico_City
+U000367,1,México,Guanajuato,León,21.1057,-101.6311,America/Mexico_City
+U000368,1,Estados Unidos,California,Los Ángeles,34.0481,-118.2935,America/Los_Angeles
+U000370,1,México,Campeche,Campeche,19.8381,-90.5616,America/Merida
+U000373,1,México,Campeche,Campeche,19.8494,-90.4627,America/Merida
+U000375,1,México,CDMX,Ciudad de México,19.4848,-99.1213,America/Mexico_City
+U000376,1,México,Nuevo León,Monterrey,25.6882,-100.2371,America/Monterrey
+U000378,1,Estados Unidos,California,Los Ángeles,34.0051,-118.2038,America/Los_Angeles
+U000380,1,México,Nuevo León,Monterrey,25.6283,-100.3662,America/Monterrey
+U000382,1,México,Jalisco,Guadalajara,20.7333,-103.3501,America/Mexico_City
+U000383,1,México,Puebla,Puebla,19.0154,-98.2517,America/Mexico_City
+U000384,1,México,Nuevo León,Monterrey,25.6725,-100.3573,America/Monterrey
+U000385,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000386,1,México,Nuevo León,Monterrey,25.6645,-100.2611,America/Monterrey
+U000387,1,México,Baja California,Tijuana,32.5859,-116.9815,America/Tijuana
+U000388,1,México,Baja California,Tijuana,32.4627,-117.0579,America/Tijuana
+U000389,1,Colombia,Cundinamarca,Bogotá,4.7496,-74.0123,America/Bogota
+U000390,1,México,Guanajuato,León,21.1971,-101.6425,America/Mexico_City
+U000391,1,México,CDMX,Ciudad de México,19.4886,-99.0705,America/Mexico_City
+U000395,1,México,Nuevo León,Monterrey,25.6034,-100.2593,America/Monterrey
+U000397,1,México,Quintana Roo,Cancún,21.2069,-86.8035,America/Cancun
+U000399,1,México,Baja California,Tijuana,,,America/Tijuana
+U000400,1,México,CDMX,Ciudad de México,19.3794,-99.1565,America/Mexico_City
+U000401,1,México,Yucatán,Mérida,20.9427,-89.6713,America/Merida
+U000402,1,Chile,Región Metropolitana,Santiago,,,America/Santiago
+U000403,1,México,Jalisco,Guadalajara,20.6957,-103.3022,America/Mexico_City
+U000405,1,México,CDMX,Ciudad de México,19.441,-99.0994,America/Mexico_City
+U000406,1,México,Yucatán,Mérida,21.0251,-89.5946,America/Merida
+U000407,1,México,Puebla,Puebla,19.0605,-98.1608,America/Mexico_City
+U000408,1,México,Yucatán,Mérida,20.9081,-89.6674,America/Merida
+U000409,1,México,Chihuahua,Chihuahua,28.7049,-106.0957,America/Chihuahua
+U000411,1,México,Jalisco,Guadalajara,20.7332,-103.334,America/Mexico_City
+U000412,1,México,CDMX,Ciudad de México,19.4536,-99.1041,America/Mexico_City
+U000415,1,México,Yucatán,Mérida,,,America/Merida
+U000416,1,México,Puebla,Puebla,19.107,-98.1815,America/Mexico_City
+U000418,1,México,Yucatán,Mérida,21.05,-89.6401,America/Merida
+U000419,1,México,CDMX,Ciudad de México,19.4127,-99.0913,America/Mexico_City
+U000420,1,México,Querétaro,Querétaro,20.6624,-100.3753,America/Mexico_City
+U000421,1,Colombia,Cundinamarca,Bogotá,4.7824,-73.997,America/Bogota
+U000422,1,México,Jalisco,Guadalajara,20.6594,-103.3954,America/Mexico_City
+U000423,1,México,Quintana Roo,Cancún,21.1168,-86.8708,America/Cancun
+U000424,1,México,CDMX,Ciudad de México,19.4885,-99.1752,America/Mexico_City
+U000425,1,México,Veracruz,Veracruz,19.2335,-96.1169,America/Mexico_City
+U000426,1,México,CDMX,Ciudad de México,19.4643,-99.0678,America/Mexico_City
+U000428,1,México,CDMX,Ciudad de México,19.5064,-99.1478,America/Mexico_City
+U000429,1,México,Puebla,Puebla,,,America/Mexico_City
+U000430,1,Colombia,Cundinamarca,Bogotá,,,America/Bogota
+U000431,1,México,CDMX,Ciudad de México,19.3955,-99.1824,America/Mexico_City
+U000432,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000433,1,Colombia,Cundinamarca,Bogotá,4.6398,-74.1332,America/Bogota
+U000435,1,España,Comunidad de Madrid,Madrid,40.4618,-3.7419,Europe/Madrid
+U000436,1,México,Yucatán,Mérida,20.962,-89.6017,America/Merida
+U000437,1,México,Jalisco,Guadalajara,20.5976,-103.3248,America/Mexico_City
+U000438,1,Estados Unidos,California,Los Ángeles,34.0655,-118.1718,America/Los_Angeles
+U000439,1,México,Oaxaca,Oaxaca,,,America/Mexico_City
+U000440,1,México,CDMX,Ciudad de México,19.5039,-99.0624,America/Mexico_City
+U000441,1,México,CDMX,Ciudad de México,19.3624,-99.188,America/Mexico_City
+U000442,1,México,CDMX,Ciudad de México,19.3615,-99.0545,America/Mexico_City
+U000443,1,México,Yucatán,Mérida,20.9933,-89.5819,America/Merida
+U000444,1,Chile,Región Metropolitana,Santiago,-33.4471,-70.6212,America/Santiago
+U000445,1,México,Puebla,Puebla,18.9654,-98.1341,America/Mexico_City
+U000447,1,México,Jalisco,Guadalajara,20.662,-103.277,America/Mexico_City
+U000448,1,México,CDMX,Ciudad de México,19.4716,-99.0934,America/Mexico_City
+U000449,1,Chile,Región Metropolitana,Santiago,-33.4109,-70.6857,America/Santiago
+U000450,1,México,Oaxaca,Oaxaca,17.0677,-96.7311,America/Mexico_City
+U000451,1,México,Querétaro,Querétaro,20.5334,-100.4626,America/Mexico_City
+U000452,1,Perú,Lima,Lima,-12.1014,-77.025,America/Lima
+U000453,1,México,Oaxaca,Oaxaca,,,America/Mexico_City
+U000454,1,México,Tabasco,Villahermosa,17.9774,-92.9927,America/Mexico_City
+U000455,1,México,Nuevo León,Monterrey,25.6399,-100.2581,America/Monterrey
+U000456,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000457,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000458,1,México,Yucatán,Mérida,20.9826,-89.5557,America/Merida
+U000459,1,México,Guanajuato,León,21.1717,-101.6315,America/Mexico_City
+U000460,1,México,Puebla,Puebla,19.0645,-98.2598,America/Mexico_City
+U000461,1,México,CDMX,Ciudad de México,19.4534,-99.2087,America/Mexico_City
+U000462,1,México,CDMX,Ciudad de México,19.4005,-99.1877,America/Mexico_City
+U000464,1,México,Jalisco,Guadalajara,20.6231,-103.2999,America/Mexico_City
+U000466,1,México,Quintana Roo,Cancún,21.1087,-86.9066,America/Cancun
+U000467,1,México,Jalisco,Guadalajara,20.7317,-103.317,America/Mexico_City
+U000468,1,Argentina,Buenos Aires,Buenos Aires,-34.5892,-58.4098,America/Argentina/Buenos_Aires
+U000469,1,México,CDMX,Ciudad de México,19.4367,-99.0733,America/Mexico_City
+U000470,1,Argentina,Buenos Aires,Buenos Aires,-34.6082,-58.3935,America/Argentina/Buenos_Aires
+U000471,1,México,CDMX,Ciudad de México,19.5087,-99.1652,America/Mexico_City
+U000472,1,México,Jalisco,Guadalajara,20.7057,-103.4182,America/Mexico_City
+U000473,1,México,Tabasco,Villahermosa,18.0264,-92.943,America/Mexico_City
+U000474,1,México,Tabasco,Villahermosa,17.9342,-92.9919,America/Mexico_City
+U000475,1,México,Nuevo León,Monterrey,25.7172,-100.3647,America/Monterrey
+U000476,1,México,Baja California,Tijuana,32.5133,-117.024,America/Tijuana
+U000477,1,México,Guanajuato,León,21.1082,-101.7198,America/Mexico_City
+U000478,1,Colombia,Cundinamarca,Bogotá,4.6487,-74.0437,America/Bogota
+U000479,1,México,Oaxaca,Oaxaca,17.1167,-96.7505,America/Mexico_City
+U000480,1,México,CDMX,Ciudad de México,19.3589,-99.1174,America/Mexico_City
+U000481,1,México,Campeche,Campeche,19.8213,-90.4704,America/Merida
+U000483,1,México,Nuevo León,Monterrey,25.7485,-100.2829,America/Monterrey
+U000484,1,México,CDMX,Ciudad de México,19.4545,-99.0632,America/Mexico_City
+U000485,1,México,CDMX,Ciudad de México,19.477,-99.116,America/Mexico_City
+U000486,1,México,Yucatán,Mérida,20.9367,-89.5726,America/Merida
+U000487,1,México,Baja California,Tijuana,32.4625,-117.0514,America/Tijuana
+U000488,1,México,Nuevo León,Monterrey,25.6048,-100.3438,America/Monterrey
+U000489,1,México,Guanajuato,León,21.0834,-101.7056,America/Mexico_City
+U000490,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000491,1,México,Guanajuato,León,21.1315,-101.6286,America/Mexico_City
+U000493,1,México,Puebla,Puebla,19.0344,-98.1941,America/Mexico_City
+U000494,1,Argentina,Buenos Aires,Buenos Aires,-34.6507,-58.4555,America/Argentina/Buenos_Aires
+U000495,1,México,Jalisco,Guadalajara,20.7457,-103.3103,America/Mexico_City
+U000496,1,México,Tabasco,Villahermosa,18.054,-92.988,America/Mexico_City
+U000497,1,México,Jalisco,Guadalajara,20.638,-103.3989,America/Mexico_City
+U000498,1,México,Yucatán,Mérida,21.0041,-89.6381,America/Merida
+U000499,1,México,Querétaro,Querétaro,20.612,-100.4447,America/Mexico_City
+U000500,1,México,Jalisco,Guadalajara,20.6871,-103.4227,America/Mexico_City
+U000501,1,México,CDMX,Ciudad de México,19.4866,-99.0985,America/Mexico_City
+U000502,1,México,Tabasco,Villahermosa,17.9298,-92.9381,America/Mexico_City
+U000503,1,México,Yucatán,Mérida,21.0372,-89.5468,America/Merida
+U000505,1,Argentina,Buenos Aires,Buenos Aires,-34.6185,-58.3958,America/Argentina/Buenos_Aires
+U000506,1,México,CDMX,Ciudad de México,19.3725,-99.2025,America/Mexico_City
+U000507,1,México,Quintana Roo,Cancún,21.2146,-86.8645,America/Cancun
+U000508,1,Estados Unidos,California,Los Ángeles,34.0283,-118.31,America/Los_Angeles
+U000509,1,México,CDMX,Ciudad de México,19.439,-99.0502,America/Mexico_City
+U000510,1,México,Tabasco,Villahermosa,18.008,-92.9671,America/Mexico_City
+U000511,1,Perú,Lima,Lima,-11.99,-77.0517,America/Lima
+U000513,1,México,Nuevo León,Monterrey,25.7387,-100.2321,America/Monterrey
+U000514,1,México,Querétaro,Querétaro,20.5978,-100.44,America/Mexico_City
+U000516,1,España,Comunidad de Madrid,Madrid,40.3628,-3.6855,Europe/Madrid
+U000517,1,México,Puebla,Puebla,19.1179,-98.1933,America/Mexico_City
+U000518,1,México,Yucatán,Mérida,21.0424,-89.6,America/Merida
+U000519,1,México,Nuevo León,Monterrey,25.7003,-100.3516,America/Monterrey
+U000520,1,México,Nuevo León,Monterrey,25.6588,-100.2312,America/Monterrey
+U000521,1,México,Baja California,Tijuana,,,America/Tijuana
+U000522,1,México,Guanajuato,León,21.1742,-101.7205,America/Mexico_City
+U000523,1,Perú,Lima,Lima,-12.034,-76.9891,America/Lima
+U000524,1,México,Yucatán,Mérida,20.9559,-89.6934,America/Merida
+U000525,1,México,Jalisco,Guadalajara,20.5952,-103.4192,America/Mexico_City
+U000526,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000527,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000528,1,México,Guanajuato,León,21.0602,-101.6282,America/Mexico_City
+U000529,1,México,CDMX,Ciudad de México,19.3761,-99.0981,America/Mexico_City
+U000531,1,Chile,Región Metropolitana,Santiago,-33.5062,-70.7417,America/Santiago
+U000532,1,México,Baja California,Tijuana,32.502,-117.0319,America/Tijuana
+U000533,1,Estados Unidos,California,Los Ángeles,33.9915,-118.3071,America/Los_Angeles
+U000534,1,México,CDMX,Ciudad de México,19.3923,-99.1385,America/Mexico_City
+U000536,1,México,Yucatán,Mérida,20.995,-89.6782,America/Merida
+U000537,1,México,Querétaro,Querétaro,20.58,-100.3569,America/Mexico_City
+U000538,1,Argentina,Buenos Aires,Buenos Aires,-34.5279,-58.3247,America/Argentina/Buenos_Aires
+U000539,1,Estados Unidos,California,Los Ángeles,34.0824,-118.2867,America/Los_Angeles
+U000541,1,México,Nuevo León,Monterrey,25.7472,-100.3664,America/Monterrey
+U000543,1,México,Veracruz,Veracruz,,,America/Mexico_City
+U000544,1,México,Tabasco,Villahermosa,,,America/Mexico_City
+U000545,1,México,Querétaro,Querétaro,20.6588,-100.4488,America/Mexico_City
+U000546,1,México,Nuevo León,Monterrey,25.6682,-100.298,America/Monterrey
+U000547,1,México,CDMX,Ciudad de México,19.5096,-99.1969,America/Mexico_City
+U000549,1,México,Yucatán,Mérida,20.9148,-89.6705,America/Merida
+U000550,1,México,CDMX,Ciudad de México,19.4801,-99.0906,America/Mexico_City
+U000551,1,México,CDMX,Ciudad de México,19.4019,-99.1325,America/Mexico_City
+U000552,1,México,Yucatán,Mérida,20.9996,-89.5569,America/Merida
+U000553,1,Estados Unidos,Texas,Houston,29.7294,-95.445,America/Chicago
+U000554,1,México,CDMX,Ciudad de México,19.3922,-99.177,America/Mexico_City
+U000555,1,México,Yucatán,Mérida,,,America/Merida
+U000556,1,México,Puebla,Puebla,19.1072,-98.1318,America/Mexico_City
+U000557,1,México,CDMX,Ciudad de México,19.4689,-99.1551,America/Mexico_City
+U000558,1,México,Quintana Roo,Cancún,21.227,-86.83,America/Cancun
+U000559,1,México,Nuevo León,Monterrey,25.671,-100.3307,America/Monterrey
+U000560,1,Estados Unidos,Texas,Houston,29.7861,-95.314,America/Chicago
+U000561,1,México,Yucatán,Mérida,20.9801,-89.675,America/Merida
+U000562,1,México,Tabasco,Villahermosa,17.9732,-92.8848,America/Mexico_City
+U000563,1,México,Yucatán,Mérida,20.9146,-89.5829,America/Merida
+U000564,1,México,CDMX,Ciudad de México,19.4592,-99.1374,America/Mexico_City
+U000565,1,México,Guanajuato,León,21.0723,-101.6166,America/Mexico_City
+U000566,1,México,Guanajuato,León,21.0926,-101.6831,America/Mexico_City
+U000567,1,México,Quintana Roo,Cancún,21.1605,-86.7974,America/Cancun
+U000568,1,México,CDMX,Ciudad de México,19.3503,-99.1643,America/Mexico_City
+U000569,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000570,1,México,CDMX,Ciudad de México,19.3839,-99.1656,America/Mexico_City
+U000571,1,México,Tabasco,Villahermosa,,,America/Mexico_City
+U000572,1,México,CDMX,Ciudad de México,19.3653,-99.1951,America/Mexico_City
+U000573,1,México,CDMX,Ciudad de México,19.3731,-99.1738,America/Mexico_City
+U000574,1,México,Querétaro,Querétaro,20.5143,-100.3871,America/Mexico_City
+U000576,1,México,CDMX,Ciudad de México,19.43,-99.196,America/Mexico_City
+U000579,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000580,1,México,CDMX,Ciudad de México,19.4178,-99.0758,America/Mexico_City
+U000581,1,México,CDMX,Ciudad de México,19.3715,-99.0674,America/Mexico_City
+U000582,1,México,Quintana Roo,Cancún,21.2092,-86.8639,America/Cancun
+U000583,1,México,Yucatán,Mérida,20.9935,-89.5998,America/Merida
+U000584,1,México,CDMX,Ciudad de México,19.4962,-99.1901,America/Mexico_City
+U000585,1,México,Jalisco,Guadalajara,20.6352,-103.3025,America/Mexico_City
+U000588,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000589,1,Colombia,Cundinamarca,Bogotá,4.6975,-74.1091,America/Bogota
+U000591,1,México,CDMX,Ciudad de México,19.3718,-99.089,America/Mexico_City
+U000593,1,Colombia,Cundinamarca,Bogotá,4.7261,-74.0844,America/Bogota
+U000594,1,México,Campeche,Campeche,19.7942,-90.5139,America/Merida
+U000595,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000596,1,México,Querétaro,Querétaro,20.516,-100.438,America/Mexico_City
+U000597,1,México,Nuevo León,Monterrey,25.658,-100.2797,America/Monterrey
+U000598,1,México,Baja California,Tijuana,32.5553,-117.0594,America/Tijuana
+U000599,1,Argentina,Buenos Aires,Buenos Aires,-34.6781,-58.4369,America/Argentina/Buenos_Aires
+U000600,1,Chile,Región Metropolitana,Santiago,-33.378,-70.6651,America/Santiago
+U000601,1,México,Yucatán,Mérida,20.896,-89.5968,America/Merida
+U000602,1,México,Jalisco,Guadalajara,20.7462,-103.2805,America/Mexico_City
+U000603,1,México,Baja California,Tijuana,32.4317,-117.0667,America/Tijuana
+U000604,1,México,Nuevo León,Monterrey,25.7262,-100.2808,America/Monterrey
+U000605,1,España,Comunidad de Madrid,Madrid,40.3816,-3.7265,Europe/Madrid
+U000606,1,México,Campeche,Campeche,19.8764,-90.578,America/Merida
+U000607,1,México,Quintana Roo,Cancún,21.1346,-86.875,America/Cancun
+U000609,1,México,Nuevo León,Monterrey,25.602,-100.2587,America/Monterrey
+U000611,1,Estados Unidos,California,Los Ángeles,34.0711,-118.2351,America/Los_Angeles
+U000614,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000615,1,México,CDMX,Ciudad de México,19.5087,-99.1186,America/Mexico_City
+U000616,1,México,Baja California,Tijuana,32.4399,-117.0939,America/Tijuana
+U000617,1,España,Comunidad de Madrid,Madrid,40.4837,-3.7485,Europe/Madrid
+U000618,1,México,Baja California,Tijuana,32.5589,-117.0542,America/Tijuana
+U000619,1,México,CDMX,Ciudad de México,19.4684,-99.2005,America/Mexico_City
+U000621,1,México,Jalisco,Guadalajara,20.592,-103.3205,America/Mexico_City
+U000622,1,México,CDMX,Ciudad de México,19.3814,-99.2005,America/Mexico_City
+U000624,1,México,Yucatán,Mérida,21.0048,-89.6001,America/Merida
+U000625,1,México,Puebla,Puebla,18.9904,-98.2417,America/Mexico_City
+U000626,1,México,CDMX,Ciudad de México,19.3525,-99.2084,America/Mexico_City
+U000627,1,Colombia,Cundinamarca,Bogotá,4.7643,-74.0279,America/Bogota
+U000628,1,México,Guanajuato,León,21.1643,-101.6236,America/Mexico_City
+U000629,1,México,CDMX,Ciudad de México,19.4003,-99.0677,America/Mexico_City
+U000630,1,México,Campeche,Campeche,19.8971,-90.5794,America/Merida
+U000631,1,Colombia,Cundinamarca,Bogotá,4.6703,-74.1414,America/Bogota
+U000632,1,México,Chihuahua,Chihuahua,28.7017,-106.0331,America/Chihuahua
+U000633,1,México,Nuevo León,Monterrey,25.5991,-100.2956,America/Monterrey
+U000634,1,México,Querétaro,Querétaro,20.643,-100.3697,America/Mexico_City
+U000635,1,Colombia,Cundinamarca,Bogotá,4.7454,-74.1428,America/Bogota
+U000637,1,Estados Unidos,California,Los Ángeles,34.0639,-118.2887,America/Los_Angeles
+U000638,1,México,Chihuahua,Chihuahua,28.6757,-106.0212,America/Chihuahua
+U000639,1,México,CDMX,Ciudad de México,19.4306,-99.0912,America/Mexico_City
+U000640,1,México,CDMX,Ciudad de México,19.3776,-99.0922,America/Mexico_City
+U000641,1,México,Yucatán,Mérida,20.9223,-89.5804,America/Merida
+U000642,1,México,Yucatán,Mérida,21.0394,-89.6091,America/Merida
+U000643,1,México,Jalisco,Guadalajara,20.6605,-103.3785,America/Mexico_City
+U000644,1,México,Jalisco,Guadalajara,20.6237,-103.2885,America/Mexico_City
+U000645,1,México,Jalisco,Guadalajara,20.6238,-103.3372,America/Mexico_City
+U000646,1,México,Puebla,Puebla,18.9818,-98.249,America/Mexico_City
+U000647,1,México,Yucatán,Mérida,20.9321,-89.6156,America/Merida
+U000649,1,México,Tabasco,Villahermosa,18.067,-93.0077,America/Mexico_City
+U000650,1,México,Guanajuato,León,21.0933,-101.6948,America/Mexico_City
+U000651,1,México,Oaxaca,Oaxaca,,,America/Mexico_City
+U000652,1,México,Yucatán,Mérida,20.9028,-89.5411,America/Merida
+U000653,1,México,Yucatán,Mérida,20.9772,-89.5495,America/Merida
+U000654,1,México,Jalisco,Guadalajara,20.6921,-103.3037,America/Mexico_City
+U000655,1,México,CDMX,Ciudad de México,19.4409,-99.0613,America/Mexico_City
+U000656,1,México,Yucatán,Mérida,,,America/Merida
+U000658,1,Colombia,Cundinamarca,Bogotá,4.7565,-74.024,America/Bogota
+U000659,1,México,Chihuahua,Chihuahua,,,America/Chihuahua
+U000660,1,México,Querétaro,Querétaro,20.6174,-100.4518,America/Mexico_City
+U000661,1,México,Puebla,Puebla,19.0244,-98.1975,America/Mexico_City
+U000663,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000664,1,México,CDMX,Ciudad de México,19.4544,-99.191,America/Mexico_City
+U000665,1,México,CDMX,Ciudad de México,19.4917,-99.0844,America/Mexico_City
+U000666,1,México,Nuevo León,Monterrey,25.6152,-100.314,America/Monterrey
+U000667,1,México,Guanajuato,León,21.0647,-101.6254,America/Mexico_City
+U000669,1,México,Yucatán,Mérida,21.029,-89.5558,America/Merida
+U000670,1,México,Quintana Roo,Cancún,21.0964,-86.8192,America/Cancun
+U000671,1,México,Campeche,Campeche,19.8383,-90.5479,America/Merida
+U000673,1,México,Jalisco,Guadalajara,20.6683,-103.3105,America/Mexico_City
+U000674,1,México,Tabasco,Villahermosa,17.919,-92.9596,America/Mexico_City
+U000676,1,México,Nuevo León,Monterrey,25.6198,-100.2371,America/Monterrey
+U000677,1,México,CDMX,Ciudad de México,19.3601,-99.2023,America/Mexico_City
+U000678,1,México,Nuevo León,Monterrey,25.6843,-100.3717,America/Monterrey
+U000679,1,México,Campeche,Campeche,19.8458,-90.553,America/Merida
+U000680,1,Chile,Región Metropolitana,Santiago,-33.4278,-70.6081,America/Santiago
+U000684,1,México,Campeche,Campeche,19.8427,-90.5385,America/Merida
+U000685,1,México,Nuevo León,Monterrey,25.7468,-100.2611,America/Monterrey
+U000686,1,México,Puebla,Puebla,19.0472,-98.2681,America/Mexico_City
+U000687,1,México,Nuevo León,Monterrey,25.6394,-100.2618,America/Monterrey
+U000688,1,México,Yucatán,Mérida,20.9841,-89.6178,America/Merida
+U000689,1,México,Nuevo León,Monterrey,25.6743,-100.2906,America/Monterrey
+U000690,1,México,Campeche,Campeche,19.8881,-90.451,America/Merida
+U000692,1,México,Jalisco,Guadalajara,20.6537,-103.319,America/Mexico_City
+U000694,1,México,CDMX,Ciudad de México,19.4146,-99.0798,America/Mexico_City
+U000695,1,México,Quintana Roo,Cancún,21.1878,-86.8059,America/Cancun
+U000697,1,México,Yucatán,Mérida,20.9887,-89.6568,America/Merida
+U000698,1,México,Puebla,Puebla,19.0938,-98.2339,America/Mexico_City
+U000699,1,México,Yucatán,Mérida,21.0369,-89.5541,America/Merida
+U000700,1,México,Yucatán,Mérida,,,America/Merida
+U000701,1,Chile,Región Metropolitana,Santiago,,,America/Santiago
+U000702,1,México,CDMX,Ciudad de México,19.3995,-99.107,America/Mexico_City
+U000703,1,México,Guanajuato,León,21.1472,-101.6238,America/Mexico_City
+U000704,1,México,CDMX,Ciudad de México,19.3866,-99.0747,America/Mexico_City
+U000705,1,México,Quintana Roo,Cancún,21.1226,-86.8708,America/Cancun
+U000706,1,México,Jalisco,Guadalajara,20.7395,-103.389,America/Mexico_City
+U000708,1,México,Chihuahua,Chihuahua,28.5532,-106.0877,America/Chihuahua
+U000709,1,México,CDMX,Ciudad de México,19.3806,-99.1289,America/Mexico_City
+U000710,1,México,Jalisco,Guadalajara,20.7273,-103.4126,America/Mexico_City
+U000711,1,México,Yucatán,Mérida,20.9145,-89.5441,America/Merida
+U000713,1,México,Tabasco,Villahermosa,17.9471,-92.8676,America/Mexico_City
+U000714,1,Estados Unidos,Texas,Houston,29.7483,-95.439,America/Chicago
+U000715,1,México,Baja California,Tijuana,32.4771,-116.9962,America/Tijuana
+U000717,1,México,Yucatán,Mérida,20.9765,-89.6459,America/Merida
+U000719,1,México,Yucatán,Mérida,,,America/Merida
+U000721,1,México,Jalisco,Guadalajara,20.6587,-103.4043,America/Mexico_City
+U000722,1,Perú,Lima,Lima,-12.1049,-77.1057,America/Lima
+U000723,1,Perú,Lima,Lima,-12.0816,-77.0747,America/Lima
+U000724,1,México,Querétaro,Querétaro,20.5115,-100.3934,America/Mexico_City
+U000725,1,México,CDMX,Ciudad de México,19.4323,-99.1594,America/Mexico_City
+U000726,1,México,Quintana Roo,Cancún,21.1716,-86.8078,America/Cancun
+U000727,1,México,Yucatán,Mérida,,,America/Merida
+U000728,1,México,Querétaro,Querétaro,20.6111,-100.4403,America/Mexico_City
+U000732,1,México,Campeche,Campeche,19.8508,-90.6019,America/Merida
+U000733,1,México,Campeche,Campeche,19.863,-90.5894,America/Merida
+U000735,1,México,Campeche,Campeche,19.9096,-90.5579,America/Merida
+U000736,1,México,Puebla,Puebla,18.9876,-98.1745,America/Mexico_City
+U000737,1,México,Yucatán,Mérida,20.9271,-89.5461,America/Merida
+U000738,1,México,Campeche,Campeche,19.85,-90.4958,America/Merida
+U000739,1,México,Guanajuato,León,21.0508,-101.6412,America/Mexico_City
+U000741,1,México,Yucatán,Mérida,20.9641,-89.6142,America/Merida
+U000742,1,Chile,Región Metropolitana,Santiago,-33.5119,-70.7054,America/Santiago
+U000743,1,México,Campeche,Campeche,19.8767,-90.4628,America/Merida
+U000744,1,México,Yucatán,Mérida,20.9876,-89.5421,America/Merida
+U000745,1,México,CDMX,Ciudad de México,19.3757,-99.1721,America/Mexico_City
+U000746,1,México,Jalisco,Guadalajara,20.7219,-103.3615,America/Mexico_City
+U000747,1,México,Nuevo León,Monterrey,25.6366,-100.3212,America/Monterrey
+U000748,1,México,Querétaro,Querétaro,20.5675,-100.3526,America/Mexico_City
+U000750,1,México,Yucatán,Mérida,,,America/Merida
+U000752,1,México,Puebla,Puebla,18.9964,-98.2614,America/Mexico_City
+U000753,1,México,CDMX,Ciudad de México,19.3527,-99.0528,America/Mexico_City
+U000754,1,México,Yucatán,Mérida,20.9833,-89.564,America/Merida
+U000755,1,México,CDMX,Ciudad de México,19.4485,-99.1242,America/Mexico_City
+U000756,1,México,Campeche,Campeche,19.8145,-90.4738,America/Merida
+U000757,1,México,Oaxaca,Oaxaca,17.141,-96.7268,America/Mexico_City
+U000758,1,México,CDMX,Ciudad de México,19.4483,-99.0604,America/Mexico_City
+U000759,1,México,Yucatán,Mérida,20.9921,-89.6563,America/Merida
+U000760,1,México,Yucatán,Mérida,21.0193,-89.6988,America/Merida
+U000761,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000762,1,México,Yucatán,Mérida,20.9974,-89.6485,America/Merida
+U000763,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000764,1,México,CDMX,Ciudad de México,19.3758,-99.0757,America/Mexico_City
+U000766,1,México,CDMX,Ciudad de México,19.3815,-99.1079,America/Mexico_City
+U000767,1,Estados Unidos,California,Los Ángeles,34.041,-118.3149,America/Los_Angeles
+U000768,1,México,Yucatán,Mérida,20.9874,-89.5853,America/Merida
+U000769,1,España,Comunidad de Madrid,Madrid,40.3573,-3.7234,Europe/Madrid
+U000770,1,México,Baja California,Tijuana,32.5202,-117.0094,America/Tijuana
+U000771,1,México,Quintana Roo,Cancún,21.2146,-86.8661,America/Cancun
+U000772,1,México,Yucatán,Mérida,20.9618,-89.6935,America/Merida
+U000773,1,México,Puebla,Puebla,19.0773,-98.1775,America/Mexico_City
+U000774,1,México,CDMX,Ciudad de México,19.4073,-99.1257,America/Mexico_City
+U000775,1,México,Yucatán,Mérida,20.9074,-89.5709,America/Merida
+U000776,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000777,1,México,Yucatán,Mérida,20.9897,-89.573,America/Merida
+U000778,1,México,Oaxaca,Oaxaca,17.1215,-96.7436,America/Mexico_City
+U000779,1,Argentina,Buenos Aires,Buenos Aires,-34.6267,-58.333,America/Argentina/Buenos_Aires
+U000780,1,México,Baja California,Tijuana,32.5258,-117.1086,America/Tijuana
+U000781,1,México,Jalisco,Guadalajara,20.6151,-103.3258,America/Mexico_City
+U000782,1,México,Tabasco,Villahermosa,17.9366,-92.8584,America/Mexico_City
+U000783,1,Estados Unidos,California,Los Ángeles,34.0295,-118.1746,America/Los_Angeles
+U000785,1,México,Campeche,Campeche,19.8629,-90.4735,America/Merida
+U000787,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000788,1,Argentina,Buenos Aires,Buenos Aires,-34.6573,-58.3041,America/Argentina/Buenos_Aires
+U000789,1,México,CDMX,Ciudad de México,19.431,-99.098,America/Mexico_City
+U000790,1,México,Tabasco,Villahermosa,17.9738,-92.9456,America/Mexico_City
+U000791,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000792,1,México,Querétaro,Querétaro,,,America/Mexico_City
+U000794,1,México,Yucatán,Mérida,,,America/Merida
+U000795,1,Chile,Región Metropolitana,Santiago,,,America/Santiago
+U000798,1,México,CDMX,Ciudad de México,19.381,-99.1255,America/Mexico_City
+U000800,1,España,Comunidad de Madrid,Madrid,40.4902,-3.6696,Europe/Madrid
+U000801,1,México,Yucatán,Mérida,20.971,-89.5777,America/Merida
+U000802,1,Estados Unidos,Texas,Houston,29.6973,-95.3996,America/Chicago
+U000803,1,México,Quintana Roo,Cancún,21.1991,-86.9262,America/Cancun
+U000804,1,México,Yucatán,Mérida,20.9488,-89.5948,America/Merida
+U000805,1,México,Puebla,Puebla,19.0137,-98.2394,America/Mexico_City
+U000806,1,México,Guanajuato,León,21.1467,-101.6501,America/Mexico_City
+U000807,1,Estados Unidos,Texas,Houston,29.7097,-95.3858,America/Chicago
+U000808,1,México,Yucatán,Mérida,20.9724,-89.6809,America/Merida
+U000809,1,México,CDMX,Ciudad de México,19.492,-99.1844,America/Mexico_City
+U000810,1,México,Nuevo León,Monterrey,25.5992,-100.3481,America/Monterrey
+U000813,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000814,1,México,Yucatán,Mérida,20.8973,-89.5894,America/Merida
+U000816,1,México,Campeche,Campeche,19.899,-90.5251,America/Merida
+U000818,1,Perú,Lima,Lima,-12.065,-76.998,America/Lima
+U000819,1,México,Campeche,Campeche,,,America/Merida
+U000820,1,Colombia,Cundinamarca,Bogotá,4.6346,-74.0371,America/Bogota
+U000821,1,México,Tabasco,Villahermosa,17.9259,-92.976,America/Mexico_City
+U000822,1,México,Nuevo León,Monterrey,25.724,-100.267,America/Monterrey
+U000823,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000824,1,Colombia,Cundinamarca,Bogotá,,,America/Bogota
+U000825,1,México,CDMX,Ciudad de México,19.4214,-99.2056,America/Mexico_City
+U000826,1,Argentina,Buenos Aires,Buenos Aires,-34.6526,-58.4294,America/Argentina/Buenos_Aires
+U000827,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000829,1,México,Yucatán,Mérida,21.0145,-89.6955,America/Merida
+U000830,1,México,CDMX,Ciudad de México,19.378,-99.1572,America/Mexico_City
+U000831,1,México,Yucatán,Mérida,21.0487,-89.6048,America/Merida
+U000833,1,México,Chihuahua,Chihuahua,28.6675,-106.0739,America/Chihuahua
+U000834,1,México,Jalisco,Guadalajara,20.6082,-103.4119,America/Mexico_City
+U000835,1,México,Yucatán,Mérida,21.029,-89.6968,America/Merida
+U000836,1,México,CDMX,Ciudad de México,19.3838,-99.1219,America/Mexico_City
+U000837,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U000838,1,México,CDMX,Ciudad de México,19.4101,-99.1289,America/Mexico_City
+U000839,1,México,Jalisco,Guadalajara,20.6132,-103.3158,America/Mexico_City
+U000840,1,México,Nuevo León,Monterrey,25.6596,-100.3327,America/Monterrey
+U000841,1,México,CDMX,Ciudad de México,19.3755,-99.1255,America/Mexico_City
+U000842,1,México,Baja California,Tijuana,32.4933,-116.9972,America/Tijuana
+U000843,1,Argentina,Buenos Aires,Buenos Aires,-34.6472,-58.3216,America/Argentina/Buenos_Aires
+U000844,1,México,Campeche,Campeche,19.9181,-90.6056,America/Merida
+U000845,1,México,Veracruz,Veracruz,19.1479,-96.0522,America/Mexico_City
+U000846,1,México,CDMX,Ciudad de México,19.3826,-99.188,America/Mexico_City
+U000847,1,México,Jalisco,Guadalajara,20.7039,-103.4009,America/Mexico_City
+U000848,1,Argentina,Buenos Aires,Buenos Aires,,,America/Argentina/Buenos_Aires
+U000849,1,México,Nuevo León,Monterrey,25.6358,-100.2885,America/Monterrey
+U000850,1,México,Nuevo León,Monterrey,25.7205,-100.361,America/Monterrey
+U000851,1,México,Yucatán,Mérida,20.9859,-89.5759,America/Merida
+U000852,1,México,Yucatán,Mérida,20.9066,-89.6843,America/Merida
+U000853,1,México,Jalisco,Guadalajara,20.6204,-103.3164,America/Mexico_City
+U000854,1,México,Guanajuato,León,21.0539,-101.6315,America/Mexico_City
+U000855,1,México,CDMX,Ciudad de México,19.4949,-99.1554,America/Mexico_City
+U000857,1,México,Quintana Roo,Cancún,21.135,-86.7941,America/Cancun
+U000859,1,Perú,Lima,Lima,,,America/Lima
+U000860,1,México,Querétaro,Querétaro,20.5669,-100.3687,America/Mexico_City
+U000861,1,México,Puebla,Puebla,18.9784,-98.2379,America/Mexico_City
+U000862,1,México,Puebla,Puebla,19.0031,-98.1507,America/Mexico_City
+U000863,1,México,CDMX,Ciudad de México,19.5019,-99.1379,America/Mexico_City
+U000864,1,México,CDMX,Ciudad de México,19.4045,-99.0593,America/Mexico_City
+U000865,1,México,CDMX,Ciudad de México,19.4803,-99.1427,America/Mexico_City
+U000866,1,México,Puebla,Puebla,19.0067,-98.1342,America/Mexico_City
+U000867,1,México,Yucatán,Mérida,20.9246,-89.6018,America/Merida
+U000869,1,México,CDMX,Ciudad de México,19.3978,-99.1714,America/Mexico_City
+U000870,1,México,Jalisco,Guadalajara,20.6361,-103.3139,America/Mexico_City
+U000871,1,México,CDMX,Ciudad de México,19.4972,-99.1657,America/Mexico_City
+U000872,1,México,CDMX,Ciudad de México,19.437,-99.159,America/Mexico_City
+U000873,1,México,Yucatán,Mérida,20.8963,-89.5484,America/Merida
+U000874,1,México,Querétaro,Querétaro,,,America/Mexico_City
+U000875,1,Chile,Región Metropolitana,Santiago,-33.5184,-70.6707,America/Santiago
+U000876,1,México,Campeche,Campeche,19.7989,-90.4772,America/Merida
+U000877,1,México,Nuevo León,Monterrey,25.6106,-100.347,America/Monterrey
+U000878,1,México,Querétaro,Querétaro,20.5326,-100.459,America/Mexico_City
+U000879,1,México,CDMX,Ciudad de México,19.4917,-99.1169,America/Mexico_City
+U000880,1,México,CDMX,Ciudad de México,19.4593,-99.174,America/Mexico_City
+U000881,1,México,Chihuahua,Chihuahua,28.7031,-106.128,America/Chihuahua
+U000882,1,México,Yucatán,Mérida,20.947,-89.6553,America/Merida
+U000883,1,México,Baja California,Tijuana,32.5399,-117.0941,America/Tijuana
+U000885,1,Perú,Lima,Lima,-12.1266,-76.9704,America/Lima
+U000886,1,México,Jalisco,Guadalajara,20.7147,-103.2747,America/Mexico_City
+U000887,1,México,Quintana Roo,Cancún,21.1926,-86.8758,America/Cancun
+U000888,1,México,Yucatán,Mérida,20.9853,-89.6886,America/Merida
+U000890,1,México,Oaxaca,Oaxaca,17.0264,-96.7882,America/Mexico_City
+U000891,1,México,Quintana Roo,Cancún,21.0801,-86.7895,America/Cancun
+U000892,1,México,CDMX,Ciudad de México,19.4584,-99.1536,America/Mexico_City
+U000893,1,Colombia,Cundinamarca,Bogotá,4.7017,-74.0254,America/Bogota
+U000894,1,México,Nuevo León,Monterrey,25.6604,-100.2696,America/Monterrey
+U000895,1,México,CDMX,Ciudad de México,19.3794,-99.1022,America/Mexico_City
+U000896,1,Estados Unidos,California,Los Ángeles,33.9972,-118.205,America/Los_Angeles
+U000897,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000898,1,México,Puebla,Puebla,19.0106,-98.2455,America/Mexico_City
+U000899,1,México,Yucatán,Mérida,20.9743,-89.563,America/Merida
+U000901,1,México,Jalisco,Guadalajara,20.6449,-103.331,America/Mexico_City
+U000902,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U000903,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000904,1,México,Jalisco,Guadalajara,20.7281,-103.4051,America/Mexico_City
+U000905,1,México,CDMX,Ciudad de México,19.4921,-99.1479,America/Mexico_City
+U000906,1,México,Yucatán,Mérida,21.0106,-89.6294,America/Merida
+U000907,1,Colombia,Cundinamarca,Bogotá,4.7059,-74.0556,America/Bogota
+U000909,1,México,Quintana Roo,Cancún,21.1111,-86.9044,America/Cancun
+U000910,1,México,Yucatán,Mérida,21.0028,-89.6832,America/Merida
+U000911,1,México,Yucatán,Mérida,,,America/Merida
+U000912,1,México,Puebla,Puebla,19.0858,-98.1837,America/Mexico_City
+U000913,1,México,Yucatán,Mérida,,,America/Merida
+U000914,1,México,Guanajuato,León,21.0791,-101.727,America/Mexico_City
+U000915,1,México,CDMX,Ciudad de México,19.5019,-99.1921,America/Mexico_City
+U000917,1,México,Yucatán,Mérida,21.0169,-89.6175,America/Merida
+U000918,1,México,Baja California,Tijuana,,,America/Tijuana
+U000919,1,México,Querétaro,Querétaro,,,America/Mexico_City
+U000920,1,México,CDMX,Ciudad de México,19.4927,-99.0933,America/Mexico_City
+U000921,1,México,Jalisco,Guadalajara,20.6529,-103.35,America/Mexico_City
+U000922,1,México,Yucatán,Mérida,21.0118,-89.5617,America/Merida
+U000923,1,México,Nuevo León,Monterrey,,,America/Monterrey
+U000924,1,México,Quintana Roo,Cancún,,,America/Cancun
+U000925,1,Estados Unidos,California,Los Ángeles,34.0515,-118.1786,America/Los_Angeles
+U000926,1,México,Yucatán,Mérida,20.9623,-89.5468,America/Merida
+U000927,1,México,CDMX,Ciudad de México,19.4124,-99.1824,America/Mexico_City
+U000929,1,México,Yucatán,Mérida,20.9469,-89.5828,America/Merida
+U000930,1,México,Yucatán,Mérida,20.9641,-89.5455,America/Merida
+U000931,1,México,Yucatán,Mérida,21.0454,-89.6124,America/Merida
+U000932,1,México,CDMX,Ciudad de México,19.4391,-99.1722,America/Mexico_City
+U000933,1,Argentina,Buenos Aires,Buenos Aires,-34.6485,-58.4398,America/Argentina/Buenos_Aires
+U000934,1,México,Querétaro,Querétaro,20.5351,-100.4545,America/Mexico_City
+U000935,1,México,CDMX,Ciudad de México,19.3869,-99.1814,America/Mexico_City
+U000936,1,Estados Unidos,California,Los Ángeles,34.0865,-118.2205,America/Los_Angeles
+U000937,1,México,Chihuahua,Chihuahua,28.6065,-106.1229,America/Chihuahua
+U000938,1,México,Jalisco,Guadalajara,20.7262,-103.4034,America/Mexico_City
+U000939,1,México,Quintana Roo,Cancún,21.1546,-86.8977,America/Cancun
+U000940,1,México,Veracruz,Veracruz,19.1101,-96.1561,America/Mexico_City
+U000941,1,México,Yucatán,Mérida,20.92,-89.6284,America/Merida
+U000942,1,México,Jalisco,Guadalajara,20.6832,-103.2999,America/Mexico_City
+U000943,1,México,CDMX,Ciudad de México,19.4599,-99.1426,America/Mexico_City
+U000944,1,México,Nuevo León,Monterrey,25.6849,-100.2796,America/Monterrey
+U000945,1,México,Oaxaca,Oaxaca,17.0965,-96.7843,America/Mexico_City
+U000946,1,México,Tabasco,Villahermosa,18.02,-92.8518,America/Mexico_City
+U000947,1,México,CDMX,Ciudad de México,19.3613,-99.1763,America/Mexico_City
+U000948,1,México,Yucatán,Mérida,21.0332,-89.6583,America/Merida
+U000949,1,México,Quintana Roo,Cancún,21.1221,-86.7784,America/Cancun
+U000950,1,México,Quintana Roo,Cancún,21.1473,-86.9129,America/Cancun
+U000951,1,México,Yucatán,Mérida,20.9408,-89.6787,America/Merida
+U000952,1,México,Yucatán,Mérida,,,America/Merida
+U000953,1,México,Quintana Roo,Cancún,21.1753,-86.805,America/Cancun
+U000954,1,México,Quintana Roo,Cancún,21.2077,-86.8502,America/Cancun
+U000955,1,México,Yucatán,Mérida,,,America/Merida
+U000956,1,México,Jalisco,Guadalajara,20.7381,-103.4201,America/Mexico_City
+U000958,1,México,Guanajuato,León,21.0488,-101.6675,America/Mexico_City
+U000959,1,Colombia,Cundinamarca,Bogotá,4.6871,-74.1179,America/Bogota
+U000960,1,México,Baja California,Tijuana,32.5575,-116.9983,America/Tijuana
+U000961,1,México,Quintana Roo,Cancún,21.1673,-86.8105,America/Cancun
+U000962,1,México,CDMX,Ciudad de México,19.4342,-99.1524,America/Mexico_City
+U000963,1,México,Nuevo León,Monterrey,25.7295,-100.3801,America/Monterrey
+U000964,1,México,Jalisco,Guadalajara,20.5992,-103.4021,America/Mexico_City
+U000967,1,México,CDMX,Ciudad de México,19.3801,-99.1966,America/Mexico_City
+U000968,1,Argentina,Buenos Aires,Buenos Aires,-34.563,-58.3716,America/Argentina/Buenos_Aires
+U000970,1,México,Querétaro,Querétaro,20.5264,-100.4689,America/Mexico_City
+U000971,1,México,CDMX,Ciudad de México,19.4985,-99.1391,America/Mexico_City
+U000973,1,México,CDMX,Ciudad de México,19.4468,-99.1478,America/Mexico_City
+U000974,1,México,CDMX,Ciudad de México,19.4491,-99.1854,America/Mexico_City
+U000975,1,México,Yucatán,Mérida,20.9406,-89.6285,America/Merida
+U000976,1,Perú,Lima,Lima,-12.0921,-77.0193,America/Lima
+U000977,1,México,Yucatán,Mérida,20.9396,-89.5479,America/Merida
+U000979,1,México,CDMX,Ciudad de México,19.4065,-99.1247,America/Mexico_City
+U000980,1,México,Querétaro,Querétaro,20.5361,-100.3668,America/Mexico_City
+U000981,1,México,Puebla,Puebla,,,America/Mexico_City
+U000982,1,México,Veracruz,Veracruz,,,America/Mexico_City
+U000984,1,México,Puebla,Puebla,19.0517,-98.2154,America/Mexico_City
+U000985,1,México,CDMX,Ciudad de México,19.3925,-99.1272,America/Mexico_City
+U000986,1,Argentina,Buenos Aires,Buenos Aires,-34.5253,-58.3636,America/Argentina/Buenos_Aires
+U000987,1,México,Quintana Roo,Cancún,21.2016,-86.7929,America/Cancun
+U000988,1,México,CDMX,Ciudad de México,19.4976,-99.1957,America/Mexico_City
+U000989,1,España,Comunidad de Madrid,Madrid,40.3738,-3.7011,Europe/Madrid
+U000990,1,Colombia,Cundinamarca,Bogotá,4.7577,-74.02,America/Bogota
+U000991,1,México,Yucatán,Mérida,21.0412,-89.6566,America/Merida
+U000992,1,México,Yucatán,Mérida,20.9888,-89.621,America/Merida
+U000993,1,México,Querétaro,Querétaro,20.6415,-100.4321,America/Mexico_City
+U000995,1,México,Chihuahua,Chihuahua,28.6241,-106.1227,America/Chihuahua
+U000996,1,México,Nuevo León,Monterrey,25.7088,-100.3498,America/Monterrey
+U000997,1,México,Veracruz,Veracruz,19.1258,-96.1611,America/Mexico_City
+U000999,1,México,Jalisco,Guadalajara,20.7306,-103.2816,America/Mexico_City
+U001000,1,México,CDMX,Ciudad de México,19.4596,-99.1883,America/Mexico_City
+U001001,1,México,Oaxaca,Oaxaca,17.1277,-96.7836,America/Mexico_City
+U001002,1,México,Guanajuato,León,21.1681,-101.7022,America/Mexico_City
+U001003,1,Argentina,Buenos Aires,Buenos Aires,-34.6462,-58.4329,America/Argentina/Buenos_Aires
+U001004,1,Colombia,Cundinamarca,Bogotá,4.7345,-74.0966,America/Bogota
+U001005,1,México,Yucatán,Mérida,20.937,-89.6185,America/Merida
+U001007,1,México,Yucatán,Mérida,21.0443,-89.6388,America/Merida
+U001008,1,México,Puebla,Puebla,18.9605,-98.2242,America/Mexico_City
+U001009,1,México,Yucatán,Mérida,20.9129,-89.625,America/Merida
+U001010,1,México,Nuevo León,Monterrey,25.6332,-100.3027,America/Monterrey
+U001011,1,México,Jalisco,Guadalajara,20.6127,-103.4116,America/Mexico_City
+U001012,1,México,Querétaro,Querétaro,20.6287,-100.3675,America/Mexico_City
+U001013,1,México,Quintana Roo,Cancún,21.1867,-86.8633,America/Cancun
+U001015,1,México,Campeche,Campeche,19.7832,-90.4769,America/Merida
+U001016,1,México,Quintana Roo,Cancún,21.1157,-86.8836,America/Cancun
+U001017,1,México,CDMX,Ciudad de México,19.4156,-99.1032,America/Mexico_City
+U001018,1,México,Guanajuato,León,21.139,-101.6364,America/Mexico_City
+U001019,1,México,Oaxaca,Oaxaca,17.1241,-96.6629,America/Mexico_City
+U001020,1,Chile,Región Metropolitana,Santiago,-33.4025,-70.6805,America/Santiago
+U001022,1,México,Yucatán,Mérida,20.966,-89.668,America/Merida
+U001023,1,México,Quintana Roo,Cancún,21.231,-86.8934,America/Cancun
+U001024,1,Argentina,Buenos Aires,Buenos Aires,-34.5974,-58.399,America/Argentina/Buenos_Aires
+U001025,1,Chile,Región Metropolitana,Santiago,-33.5093,-70.7172,America/Santiago
+U001027,1,México,Baja California,Tijuana,32.5758,-117.0073,America/Tijuana
+U001028,1,México,Nuevo León,Monterrey,25.6804,-100.2964,America/Monterrey
+U001029,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U001031,1,Perú,Lima,Lima,-11.9792,-77.0218,America/Lima
+U001033,1,México,Puebla,Puebla,19.0788,-98.2039,America/Mexico_City
+U001034,1,México,Nuevo León,Monterrey,25.7391,-100.3107,America/Monterrey
+U001035,1,México,Guanajuato,León,,,America/Mexico_City
+U001037,1,Perú,Lima,Lima,-12.0759,-77.0555,America/Lima
+U001038,1,México,Jalisco,Guadalajara,20.6425,-103.2729,America/Mexico_City
+U001039,1,Chile,Región Metropolitana,Santiago,-33.3806,-70.6792,America/Santiago
+U001040,1,México,CDMX,Ciudad de México,19.4313,-99.1918,America/Mexico_City
+U001043,1,Estados Unidos,California,Los Ángeles,34.0602,-118.2746,America/Los_Angeles
+U001044,1,México,Yucatán,Mérida,20.9812,-89.5438,America/Merida
+U001045,1,México,Tabasco,Villahermosa,17.9111,-92.9143,America/Mexico_City
+U001046,1,México,Nuevo León,Monterrey,25.6273,-100.2864,America/Monterrey
+U001049,1,México,Oaxaca,Oaxaca,17.0969,-96.6992,America/Mexico_City
+U001050,1,México,Guanajuato,León,21.1623,-101.7479,America/Mexico_City
+U001051,1,Chile,Región Metropolitana,Santiago,-33.4149,-70.6143,America/Santiago
+U001052,1,México,Yucatán,Mérida,20.9246,-89.6089,America/Merida
+U001053,1,México,Nuevo León,Monterrey,25.6814,-100.3599,America/Monterrey
+U001054,1,México,CDMX,Ciudad de México,,,America/Mexico_City
+U001055,1,México,Guanajuato,León,21.1381,-101.6694,America/Mexico_City
+U001056,1,Colombia,Cundinamarca,Bogotá,4.642,-74.0846,America/Bogota
+U001057,1,México,Jalisco,Guadalajara,,,America/Mexico_City
+U001058,1,México,Yucatán,Mérida,20.9144,-89.6813,America/Merida
+U001059,1,México,Nuevo León,Monterrey,25.6737,-100.2831,America/Monterrey
+U001060,1,Chile,Región Metropolitana,Santiago,-33.3731,-70.6083,America/Santiago
+U001061,1,México,CDMX,Ciudad de México,19.3715,-99.0591,America/Mexico_City
+U001063,1,México,Nuevo León,Monterrey,25.7144,-100.2612,America/Monterrey
+U001064,1,México,Quintana Roo,Cancún,21.173,-86.8083,America/Cancun
+U001065,1,México,Jalisco,Guadalajara,20.6636,-103.3943,America/Mexico_City
+U001066,1,México,Chihuahua,Chihuahua,28.6082,-106.1217,America/Chihuahua
+U001067,1,México,Jalisco,Guadalajara,20.7463,-103.4182,America/Mexico_City
+U001068,1,México,Jalisco,Guadalajara,20.6297,-103.3213,America/Mexico_City

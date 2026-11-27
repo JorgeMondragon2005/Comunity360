@@ -1,0 +1,32 @@
+ETL de Community 360 (Fase 2)
+
+Archivos
+- etl_community360.py      Script con las 8 etapas.
+- schema_azure.sql         Esquema de las 9 tablas para Azure SQL Database.
+- consultas_evidencia.sql  Consultas para las capturas de la nube.
+- requirements.txt         Bibliotecas de Python.
+- .env.example             Plantilla de credenciales (copiala como .env).
+
+Antes de empezar
+1. Python 3.10 o superior y el "ODBC Driver 18 for SQL Server" de Microsoft.
+2. pip install -r requirements.txt
+3. En Azure: crea la base de datos y, en el firewall del servidor, agrega tu IP.
+4. Copia .env.example como .env y llena servidor, base, usuario y contrasena.
+5. Deja los dos CSV originales en la misma carpeta (o usa --entrada con su ruta).
+
+Pasos
+1. Revisar sin tocar la nube (etapas 1 a 7):
+     python etl_community360.py --entrada . --salida salida
+   Revisa salida/log_etl.txt y salida/resumen_calidad.json.
+2. Cargar a Azure (etapa 8). La primera vez:
+     python etl_community360.py --entrada . --salida salida --cargar --crear-esquema --reiniciar
+   Si la base estaba pausada, el script reintenta la conexion hasta 5 veces.
+3. Pegar las consultas de consultas_evidencia.sql en el editor de consultas de Azure
+   y tomar las capturas.
+
+Pruebas de las reglas con datos inventados:
+     python etl_community360.py --autoprueba
+
+Notas
+- No subas el archivo .env a ningun repositorio.
+- --reiniciar vacia las tablas del modelo (no toca auth_usuarios) antes de cargar.
