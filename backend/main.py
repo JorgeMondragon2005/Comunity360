@@ -718,15 +718,16 @@ def list_quarantine(limit: int = Query(12, ge=1, le=100)):
 # -------------------------------------------------------------
 @app.post("/api/interacciones", status_code=status.HTTP_201_CREATED)
 async def create_interaction(item: InteractionCreate):
+    db_conn = None
     try:
-        conn = get_db_connection()
-        cursor = conn.cursor()
+        db_conn = get_db_connection()
+        cursor = db_conn.cursor()
 
         cursor.execute("SELECT alias FROM dbo.usuarios WHERE id_usuario = ?", (item.id_usuario,))
         user_row = cursor.fetchone()
 
         if not user_row:
-            conn.close()
+            db_conn.close()
             raise HTTPException(
                 status_code=400,
                 detail=f"Integridad referencial: El usuario '{item.id_usuario}' no existe en el padrón."
@@ -734,7 +735,7 @@ async def create_interaction(item: InteractionCreate):
 
         cursor.execute("SELECT id_interaccion FROM dbo.interacciones WHERE id_interaccion = ?", (item.id_interaccion,))
         if cursor.fetchone():
-            conn.close()
+            db_conn.close()
             raise HTTPException(status_code=409, detail=f"La interacción '{item.id_interaccion}' ya existe.")
 
         texto_limpio = item.texto.strip() if item.texto else None
@@ -768,11 +769,22 @@ async def create_interaction(item: InteractionCreate):
                         (item.id_interaccion, etq_row[0])
                     )
 
-        conn.close()
+        try:
+            db_conn.commit()
+        except Exception:
+            pass
+        db_conn.close()
 
     except HTTPException:
         raise
-    except Exception:
+    except Exception as exc:
+        if db_conn:
+            try:
+                db_conn.close()
+            except Exception:
+                pass
+            raise HTTPException(status_code=400, detail=f"Error en base de datos: {str(exc)}")
+
         u, ul, i, q, etiq, ie = load_dataframes()
         if item.id_usuario not in u["id_usuario"].values:
             raise HTTPException(
@@ -809,13 +821,14 @@ async def create_interaction(item: InteractionCreate):
 
 @app.put("/api/interacciones/{id_interaccion}")
 async def update_interaction(id_interaccion: str, update_data: InteractionUpdate):
+    db_conn = None
     try:
-        conn = get_db_connection()
-        cursor = conn.cursor()
+        db_conn = get_db_connection()
+        cursor = db_conn.cursor()
 
         cursor.execute("SELECT id_interaccion FROM dbo.interacciones WHERE id_interaccion = ?", (id_interaccion,))
         if not cursor.fetchone():
-            conn.close()
+            db_conn.close()
             raise HTTPException(status_code=404, detail="Interacción no encontrada")
 
         updates = []
@@ -834,7 +847,7 @@ async def update_interaction(id_interaccion: str, update_data: InteractionUpdate
             params.append(update_data.reacciones_recibidas)
 
         if not updates:
-            conn.close()
+            db_conn.close()
             return {"status": "unchanged"}
 
         updates.append("actualizado_en = SYSUTCDATETIME()")
@@ -842,11 +855,22 @@ async def update_interaction(id_interaccion: str, update_data: InteractionUpdate
         params.append(id_interaccion)
 
         cursor.execute(sql, params)
-        conn.close()
+        try:
+            db_conn.commit()
+        except Exception:
+            pass
+        db_conn.close()
 
     except HTTPException:
         raise
-    except Exception:
+    except Exception as exc:
+        if db_conn:
+            try:
+                db_conn.close()
+            except Exception:
+                pass
+            raise HTTPException(status_code=400, detail=f"Error en base de datos: {str(exc)}")
+
         u, ul, i, q, etiq, ie = load_dataframes()
         if id_interaccion not in i["id_interaccion"].values:
             raise HTTPException(status_code=404, detail="Interacción no encontrada")
@@ -872,22 +896,34 @@ async def update_interaction(id_interaccion: str, update_data: InteractionUpdate
 
 @app.delete("/api/interacciones/{id_interaccion}")
 async def delete_interaction(id_interaccion: str):
+    db_conn = None
     try:
-        conn = get_db_connection()
-        cursor = conn.cursor()
+        db_conn = get_db_connection()
+        cursor = db_conn.cursor()
 
         cursor.execute("SELECT id_interaccion FROM dbo.interacciones WHERE id_interaccion = ?", (id_interaccion,))
         if not cursor.fetchone():
-            conn.close()
+            db_conn.close()
             raise HTTPException(status_code=404, detail="Interacción no encontrada")
 
         cursor.execute("DELETE FROM dbo.interaccion_etiqueta WHERE id_interaccion = ?", (id_interaccion,))
         cursor.execute("DELETE FROM dbo.interacciones WHERE id_interaccion = ?", (id_interaccion,))
-        conn.close()
+        try:
+            db_conn.commit()
+        except Exception:
+            pass
+        db_conn.close()
 
     except HTTPException:
         raise
-    except Exception:
+    except Exception as exc:
+        if db_conn:
+            try:
+                db_conn.close()
+            except Exception:
+                pass
+            raise HTTPException(status_code=400, detail=f"Error en base de datos: {str(exc)}")
+
         u, ul, i, q, etiq, ie = load_dataframes()
         if id_interaccion not in i["id_interaccion"].values:
             raise HTTPException(status_code=404, detail="Interacción no encontrada")
